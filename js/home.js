@@ -84,6 +84,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { text: "IBM Watsonx.ai Hackathon", dot: "blue" },
     { text: "SDE Intern @ BlueStocks", dot: "purple" },
     { text: "ShortLQ URL Shortener live", dot: "blue" },
+    { text: "Deployed Shakthi Travels client site", dot: "green" },
     { text: "AR Virtual Try-On deployed", dot: "green" }
   ];
   
