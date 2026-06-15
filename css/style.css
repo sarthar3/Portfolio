@@ -1839,23 +1839,18 @@ body:not(.dark-mode) .theme-toggle-btn .moon-icon {
   gap: 24px;
 }
 
-.sidebar-title {
-  font-size: 1.4rem;
-  color: var(--text-main);
-  position: relative;
-  padding-bottom: 12px;
-  margin-bottom: 8px;
+.sidebar-header {
   border-bottom: 2px solid var(--border-color);
+  margin-bottom: 8px;
 }
 
-.sidebar-title::after {
-  content: '';
-  position: absolute;
-  bottom: -2px;
-  left: 0;
-  width: 60px;
-  height: 2px;
-  background: var(--primary);
+.sidebar-title {
+  display: inline-block;
+  font-size: 1.4rem;
+  color: var(--text-main);
+  padding-bottom: 12px;
+  margin-bottom: -2px;
+  border-bottom: 2px solid var(--primary);
 }
 
 .deployed-list {
