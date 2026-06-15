@@ -1839,17 +1839,11 @@ body:not(.dark-mode) .theme-toggle-btn .moon-icon {
   gap: 24px;
 }
 
-.sidebar-header {
-  border-bottom: 2px solid var(--border-color);
-  margin-bottom: 8px;
-}
-
 .sidebar-title {
-  display: inline-block;
   font-size: 1.4rem;
   color: var(--text-main);
   padding-bottom: 12px;
-  margin-bottom: -2px;
+  margin-bottom: 8px;
   border-bottom: 2px solid var(--primary);
 }
 
