@@ -83,9 +83,45 @@
     <!-- Projects Grid -->
     <section class="projects-grid-section">
       <div class="section-inner">
-        <div class="projects-grid" id="projectsGrid">
+        <div class="projects-layout">
+          <div class="projects-main">
+            <div class="projects-grid" id="projectsGrid">
 
-          <!-- CodeSentinel -->
+              <!-- ShortLQ -->
+              <div class="project-card animate-fade-up" data-tags="fullstack data" id="shortlq">
+                <div class="project-card-header pink-grad">
+                  <div class="project-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                    </svg>
+                  </div>
+                  <div class="project-card-badges">
+                    <span class="proj-badge">Full-Stack</span>
+                    <span class="proj-badge">Katomaran Hackathon</span>
+                  </div>
+                </div>
+                <div class="project-card-body">
+                  <h3>ShortLQ</h3>
+                  <p>Comprehensive URL Shortener and click analytics platform built for the Katomaran Hackathon. Supports custom aliases, expiring links, secure user authentication (signup/login) with hashed passwords, QR code generation, and interactive charts tracking visitor geolocations, devices, and daily click counts.</p>
+                  <div class="project-tech">
+                    <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB Atlas</span><span>Chart.js</span><span>REST API</span>
+                  </div>
+                  <ul class="project-bullets">
+                    <li>Detailed analytics dashboard showing visitor browser, device, and location metrics</li>
+                    <li>QR Code generation, destination URL editing, and link expiry options</li>
+                    <li>Hashed user authentication (signup/login) and secure dashboard access</li>
+                  </ul>
+                </div>
+                <div class="project-card-footer">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <a href="https://github.com/sarthar3/ShortLQ" target="_blank" class="proj-link" id="proj-shortlq-gh">GitHub →</a>
+                    <a href="https://shortlq.netlify.app" target="_blank" class="proj-link" id="proj-shortlq-live" style="color:var(--secondary);">Live Demo →</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- CodeSentinel -->
           <div class="project-card animate-fade-up" data-tags="ai fullstack" id="codesentinel">
             <div class="project-card-header indigo-grad">
               <div class="project-card-icon">
@@ -310,34 +346,6 @@
             </div>
           </div>
 
-          <!-- RocDoc -->
-          <div class="project-card animate-fade-up" data-tags="ai fullstack" id="rocdoc" style="animation-delay:.6s">
-            <div class="project-card-header indigo-grad">
-              <div class="project-card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-              </div>
-              <div class="project-card-badges">
-                <span class="proj-badge">RAG AI</span>
-                <span class="proj-badge">Full-Stack</span>
-              </div>
-            </div>
-            <div class="project-card-body">
-              <h3>RocDoc — Private AI Document Assistant</h3>
-              <p>Private AI document assistant designed for the AMD Developer Hackathon that enables users to upload PDFs, Markdown, and text files, ask natural language questions, and receive citation-grounded responses.</p>
-              <div class="project-tech">
-                <span>FastAPI</span><span>Next.js</span><span>ChromaDB</span><span>PyTorch</span><span>Groq API</span><span>RAG</span><span>WebSockets</span>
-              </div>
-              <ul class="project-bullets">
-                <li>Real-time AMD GPU telemetry dashboard via WebSockets</li>
-                <li>Ephemeral session management with citation-grounded RAG query filters</li>
-                <li>Stable split-stack deployment hosting on Render platform</li>
-              </ul>
-            </div>
-            <div class="project-card-footer">
-              <a href="https://github.com/sarthar3/RocDoc" target="_blank" class="proj-link" id="proj-rocdoc-gh">GitHub →</a>
-            </div>
-          </div>
-
           <!-- Multi-Cloud-Cost-Hygiene-Automation -->
           <div class="project-card animate-fade-up" data-tags="devops data" id="cloud-hygiene" style="animation-delay:.7s">
             <div class="project-card-header cyan-grad">
@@ -393,8 +401,72 @@
               <a href="https://github.com/sarthar3/Resqon" target="_blank" class="proj-link" id="proj-resqon-gh">GitHub →</a>
             </div>
           </div>
+            </div> <!-- projects-grid -->
+          </div> <!-- projects-main -->
 
-        </div>
+          <aside class="projects-sidebar animate-fade-left" style="animation-delay:.3s">
+            <div class="sidebar-card">
+              <div class="sidebar-card-header">
+                <div class="sidebar-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                  </svg>
+                </div>
+                <h3>Live Deployments</h3>
+              </div>
+              <div class="deployed-list">
+
+                <!-- Shakthi Travels -->
+                <div class="deployed-item">
+                  <a href="https://www.shakthitravels.in" target="_blank" class="deployed-link">
+                    www.shakthitravels.in ↗
+                  </a>
+                  <p class="deployed-desc">
+                    Full-stack travel booking application. Front-end and Node.js backend hosted on Render, PostgreSQL database. Integrated with a background cronjob to periodically ping the server, avoiding Render's free-tier cold starts and ensuring zero downtime.
+                  </p>
+                  <div class="deployed-tags">
+                    <span class="deployed-tag">Render</span>
+                    <span class="deployed-tag">PostgreSQL</span>
+                    <span class="deployed-tag">Cronjob</span>
+                    <span class="deployed-tag">Hostinger</span>
+                  </div>
+                </div>
+
+                <!-- Portopedia -->
+                <div class="deployed-item">
+                  <a href="https://portopedia.netlify.app" target="_blank" class="deployed-link">
+                    portopedia.netlify.app ↗
+                  </a>
+                  <p class="deployed-desc">
+                    Fast, serverless multi-profile display page. Built with pure HTML/CSS/JS and deployed directly onto Netlify with zero database dependencies.
+                  </p>
+                  <div class="deployed-tags">
+                    <span class="deployed-tag">Netlify</span>
+                    <span class="deployed-tag">No-DB</span>
+                    <span class="deployed-tag">Frontend</span>
+                  </div>
+                </div>
+
+                <!-- ShortLQ -->
+                <div class="deployed-item">
+                  <a href="https://shortlq.netlify.app" target="_blank" class="deployed-link">
+                    shortlq.netlify.app ↗
+                  </a>
+                  <p class="deployed-desc">
+                    URL Shortener & Analytics platform built for the Katomaran Hackathon. Front-end deployed on Netlify, Node.js API hosted on Render, and database stored in MongoDB Atlas.
+                  </p>
+                  <div class="deployed-tags">
+                    <span class="deployed-tag">Netlify</span>
+                    <span class="deployed-tag">Render</span>
+                    <span class="deployed-tag">MongoDB Atlas</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </aside>
+
+        </div> <!-- projects-layout -->
       </div>
     </section>
   </main>

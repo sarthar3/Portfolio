@@ -78,10 +78,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const activityItems = document.querySelector('.activity-items');
   const activities = [
     { text: "Built CodeSentinel DP Platform", dot: "blue" },
+    { text: "Katomaran Hackathon finalist", dot: "green" },
     { text: "AMD x LabLab.ai Hackathon", dot: "green" },
     { text: "Updated Cloud DevOps Pipeline", dot: "purple" },
     { text: "IBM Watsonx.ai Hackathon", dot: "blue" },
     { text: "SDE Intern @ BlueStocks", dot: "purple" },
+    { text: "ShortLQ URL Shortener live", dot: "blue" },
     { text: "AR Virtual Try-On deployed", dot: "green" }
   ];
   
