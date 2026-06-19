@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -18,8 +18,15 @@
       document.documentElement.classList.add('dark-mode');
     }
   </script>
+  <link rel="stylesheet" href="css/effects.css" />
 </head>
 <body>
+  <!-- Water Ripple Canvas -->
+  <canvas id="ripple-canvas" data-bg="img/bg_contact.png"></canvas>
+  <div class="page-bg-overlay"></div>
+  <!-- Custom Cursor -->
+  <div id="custom-cursor"></div>
+  <div id="cursor-dot"></div>
   <nav class="sidebar">
     <div class="sidebar-logo"><span class="logo-text">T</span></div>
     <div class="sidebar-links">
@@ -188,5 +195,6 @@
       window.location.href = `mailto:sarveshtharun3388@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   </script>
+  <script src="js/effects.js"></script>
 </body>
 </html>

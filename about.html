@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -21,8 +21,15 @@
       document.documentElement.classList.add('dark-mode');
     }
   </script>
+  <link rel="stylesheet" href="css/effects.css" />
 </head>
 <body>
+  <!-- Water Ripple Canvas -->
+  <canvas id="ripple-canvas" data-bg="img/bg_about.png"></canvas>
+  <div class="page-bg-overlay"></div>
+  <!-- Custom Cursor -->
+  <div id="custom-cursor"></div>
+  <div id="cursor-dot"></div>
   <!-- Sidebar Navigation -->
   <nav class="sidebar" id="sidebar">
     <div class="sidebar-logo"><span class="logo-text">T</span></div>
@@ -388,5 +395,6 @@
   </main>
 
   <script src="js/main.js?v=2.0.1"></script>
+  <script src="js/effects.js"></script>
 </body>
 </html>

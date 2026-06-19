@@ -21,8 +21,15 @@
       document.documentElement.classList.add('dark-mode');
     }
   </script>
+  <link rel="stylesheet" href="css/effects.css" />
 </head>
 <body>
+  <!-- Water Ripple Canvas -->
+  <canvas id="ripple-canvas" data-bg="img/bg_home.png"></canvas>
+  <div class="page-bg-overlay"></div>
+  <!-- Custom Cursor -->
+  <div id="custom-cursor"></div>
+  <div id="cursor-dot"></div>
   <!-- Sidebar Navigation -->
   <nav class="sidebar" id="sidebar">
     <div class="sidebar-logo">
@@ -222,11 +229,6 @@
             </div>
           </div>
 
-          <!-- CGPA Badge -->
-          <div class="cgpa-badge card-bottom-right">
-            <div class="cgpa-num">70%</div>
-            <div class="cgpa-label">CGPA</div>
-          </div>
         </div>
       </div>
     </section>
@@ -377,5 +379,6 @@
 
   <script src="js/main.js?v=2.0.1"></script>
   <script src="js/home.js?v=2.0.1"></script>
+  <script src="js/effects.js"></script>
 </body>
 </html>

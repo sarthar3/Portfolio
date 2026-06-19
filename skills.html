@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,8 +15,15 @@
     const savedTheme = localStorage.getItem('theme');
     if (savedTheme === 'dark') { document.documentElement.classList.add('dark-mode'); }
   </script>
+  <link rel="stylesheet" href="css/effects.css" />
 </head>
 <body>
+  <!-- Water Ripple Canvas -->
+  <canvas id="ripple-canvas" data-bg="img/bg_skills.png"></canvas>
+  <div class="page-bg-overlay"></div>
+  <!-- Custom Cursor -->
+  <div id="custom-cursor"></div>
+  <div id="cursor-dot"></div>
   <nav class="sidebar">
     <div class="sidebar-logo"><span class="logo-text">T</span></div>
     <div class="sidebar-links">
@@ -567,5 +574,6 @@
     </section>
   </main>
   <script src="js/main.js?v=2.1.0"></script>
+  <script src="js/effects.js"></script>
 </body>
 </html>
