@@ -696,9 +696,10 @@
   font-size: 0.7rem;
   padding: 3px 8px;
   background: var(--bg-app);
-  color: var(--primary);
+  color: var(--text-muted);
   border-radius: 4px;
   font-weight: 500;
+  border: 1px solid var(--border-color);
 }
 
 .feat-link {

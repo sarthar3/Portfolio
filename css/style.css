@@ -712,10 +712,10 @@ a {
   font-size: 0.75rem;
   padding: 4px 10px;
   background: var(--bg-app);
-  color: var(--primary);
+  color: var(--text-muted);
   border-radius: 6px;
   font-weight: 500;
-  border: 1px solid rgba(68, 82, 254, 0.05);
+  border: 1px solid var(--border-color);
 }
 
 .project-bullets {

@@ -312,16 +312,19 @@
   border-radius: 30px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  background: rgba(100, 116, 139, 0.1);
+  color: var(--text-muted);
+  border: 1px solid rgba(100, 116, 139, 0.2);
 }
 
-.achieve-badge.gold { background: rgba(252, 211, 77, 0.15); color: #B45309; }
-.achieve-badge.blue { background: var(--primary-glow); color: var(--primary); }
-.achieve-badge.purple { background: rgba(139, 92, 246, 0.1); color: var(--accent-purple); }
-.achieve-badge.green { background: rgba(16, 185, 129, 0.1); color: var(--accent-green); }
+.achieve-badge.gold { background: rgba(100, 116, 139, 0.1); color: var(--text-muted); border-color: rgba(100, 116, 139, 0.2); }
+.achieve-badge.blue { background: rgba(100, 116, 139, 0.1); color: var(--text-muted); border-color: rgba(100, 116, 139, 0.2); }
+.achieve-badge.purple { background: rgba(100, 116, 139, 0.1); color: var(--text-muted); border-color: rgba(100, 116, 139, 0.2); }
+.achieve-badge.green { background: rgba(100, 116, 139, 0.1); color: var(--text-muted); border-color: rgba(100, 116, 139, 0.2); }
 
 .highlight-card-gold {
-  border-color: rgba(251, 191, 36, 0.3) !important;
-  box-shadow: 0 4px 20px rgba(251, 191, 36, 0.08) !important;
+  border-color: rgba(100, 116, 139, 0.2) !important;
+  box-shadow: var(--shadow-sm) !important;
 }
 
 /* Certifications Grid */
