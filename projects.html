@@ -142,6 +142,68 @@
           <div class="projects-main">
             <div class="projects-grid" id="projectsGrid">
 
+              <!-- Ticket Summarization DaaS -->
+              <div class="project-card animate-fade-up" data-tags="ai devops" id="ticket-daas">
+                <div class="project-card-header purple-grad">
+                  <div class="project-card-icon" style="background:linear-gradient(135deg,#8B5CF6,#6366F1);">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                  </div>
+                  <div class="project-card-badges">
+                    <span class="proj-badge">LLM Distillation</span>
+                    <span class="proj-badge">Cost Optimization</span>
+                  </div>
+                </div>
+                <div class="project-card-body">
+                  <h3>Ticket Summarization DaaS — LLM Cost Optimizer</h3>
+                  <p>Production-grade Distillation-as-a-Service (DaaS) pipeline cutting LLM inference costs for enterprise IT clients (Cloud Ops, FinOps, WinOps). Employs Teacher-Student distillation (GPT-4o, Claude 3.5 Sonnet supervising Qwen-2.5-1.5B / Llama-3.2-1B) via SFT with LoRA adapters and Generalized Knowledge Distillation (GKD).</p>
+                  <div class="project-tech">
+                    <span>Python</span><span>FastAPI</span><span>PyTorch</span><span>LoRA / PEFT</span><span>Hugging Face</span><span>Generalized Knowledge Distillation (GKD)</span><span>Docker</span><span>Quantization</span>
+                  </div>
+                  <ul class="project-bullets">
+                    <li>7-phase production pipeline: baseline evaluation, SFT training, automated failure auditing, teacher supervision, GKD training, and quantized deployment (INT8/4)</li>
+                    <li>Slashes operational token and latency costs while sustaining high ROUGE-L summarization quality and low P95 latency</li>
+                    <li>Complete production REST API with FastAPI, health readiness probes, Docker multi-stage build, and operational /metrics monitoring</li>
+                  </ul>
+                </div>
+                <div class="project-card-footer">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <a href="https://github.com/sarthar3/Ticket_Summarization_DaaS" target="_blank" class="proj-link" id="proj-daas-gh">GitHub →</a>
+                    <span style="font-size:0.8rem;color:var(--text-muted);font-weight:600;">DaaS Architecture</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- IGP by Sparklehood -->
+              <div class="project-card animate-fade-up" data-tags="fullstack devops" id="igp-sparklehood" style="animation-delay:.05s">
+                <div class="project-card-header cyan-grad">
+                  <div class="project-card-icon" style="background:linear-gradient(135deg,#06b6d4,#0ea5e9);">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                  </div>
+                  <div class="project-card-badges">
+                    <span class="proj-badge">Production CRM</span>
+                    <span class="proj-badge">Company Platform</span>
+                  </div>
+                </div>
+                <div class="project-card-body">
+                  <h3>IGP by Sparklehood — EV Platform &amp; Admin CRM</h3>
+                  <p>Complete commercial EV infrastructure web portal and custom administrative CRM designed and built end-to-end for Sparklehood (Plankton Technology Pvt. Ltd.). Powers India's EV charging station network across 500+ cities with automated customer onboarding and dynamic station management.</p>
+                  <div class="project-tech">
+                    <span>React</span><span>Node.js</span><span>Express</span><span>CRM Architecture</span><span>REST API</span><span>PostgreSQL</span><span>Cloud Hosting</span>
+                  </div>
+                  <ul class="project-bullets">
+                    <li>Entire front-end and administrative CRM designed and developed from scratch for operational efficiency</li>
+                    <li>Comprehensive administrative control panel managing charging station installations, maintenance tickets, and customer lead flows</li>
+                    <li>Scalable cloud deployment supporting high-availability user traffic across nationwide metropolitan hubs</li>
+                  </ul>
+                </div>
+                <div class="project-card-footer">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <a href="https://igp.sparklehood.com" target="_blank" class="proj-link" id="proj-igp-live" style="color:var(--secondary);">Live Website (igp.sparklehood.com) →</a>
+                    <span style="font-size:0.8rem;color:var(--text-muted);font-weight:600;">Enterprise CRM</span>
+                  </div>
+                </div>
+              </div>
+
               <!-- ShortLQ -->
               <div class="project-card animate-fade-up" data-tags="fullstack data" id="shortlq">
                 <div class="project-card-header pink-grad">
@@ -497,6 +559,22 @@
           <aside class="projects-sidebar animate-fade-left" style="animation-delay:.3s">
             <h2 class="sidebar-title">Live Deployments</h2>
             <div class="deployed-list">
+
+              <!-- IGP Sparklehood -->
+              <div class="deployed-item">
+                <a href="https://igp.sparklehood.com" target="_blank" class="deployed-link">
+                  igp.sparklehood.com ↗
+                </a>
+                <p class="deployed-desc">
+                  Commercial EV infrastructure platform &amp; internal administrative CRM designed and built end-to-end for Sparklehood (Plankton Technology). Features real-time station management, lead flows, and operations CRM.
+                </p>
+                <div class="deployed-tags">
+                  <span class="deployed-tag">Sparklehood</span>
+                  <span class="deployed-tag">Admin CRM</span>
+                  <span class="deployed-tag">Full-Stack</span>
+                  <span class="deployed-tag">Production</span>
+                </div>
+              </div>
 
               <!-- Shakthi Travels -->
               <div class="deployed-item">

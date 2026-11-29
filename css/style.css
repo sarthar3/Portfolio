@@ -967,6 +967,7 @@ a {
 }
 
 .indigo-dot { border-color: var(--primary) !important; background: var(--primary-glow) !important; }
+.purple-dot { border-color: var(--accent-purple) !important; background: rgba(139, 92, 246, 0.12) !important; }
 .cyan-dot { border-color: var(--secondary) !important; background: rgba(6, 182, 212, 0.1) !important; }
 .orange-dot { border-color: var(--accent-orange) !important; background: rgba(255, 122, 0, 0.1) !important; }
 .green-dot { border-color: var(--accent-green) !important; background: rgba(16, 185, 129, 0.1) !important; }
@@ -1014,6 +1015,7 @@ a {
   color: #FFFFFF;
 }
 
+.purple-logo { background: linear-gradient(135deg, #8B5CF6, #6366F1); }
 .indigo-logo { background: linear-gradient(135deg, var(--primary), var(--accent-purple)); }
 .cyan-logo { background: linear-gradient(135deg, var(--secondary), #0ea5e9); }
 .orange-logo { background: linear-gradient(135deg, var(--accent-orange), #EF4444); }

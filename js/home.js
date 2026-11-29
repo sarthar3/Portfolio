@@ -77,6 +77,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // Simulate live background telemetry or activities like the dashboard attached
   const activityItems = document.querySelector('.activity-items');
   const activities = [
+    { text: "DevOps & Cloud Intern @ Sparklehood", dot: "purple" },
+    { text: "Building LLM Distillation (DaaS)", dot: "blue" },
+    { text: "Deployed igp.sparklehood.com portal", dot: "green" },
     { text: "Built CodeSentinel DP Platform", dot: "blue" },
     { text: "Katomaran Hackathon finalist", dot: "green" },
     { text: "AMD x LabLab.ai Hackathon", dot: "green" },
