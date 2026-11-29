@@ -2116,6 +2116,18 @@ body.dark-mode .ieee-metric {
   transform: translateY(-2px);
 }
 
+body.dark-mode .ieee-btn-secondary {
+  background: rgba(15, 23, 42, 0.75);
+  color: #F1F5F9;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+body.dark-mode .ieee-btn-secondary:hover {
+  background: rgba(30, 41, 59, 0.9);
+  border-color: var(--primary);
+  color: #FFFFFF;
+}
+
 @media (max-width: 900px) {
   .ieee-card-grid {
     grid-template-columns: 1fr;

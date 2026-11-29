@@ -787,10 +787,37 @@ body.dark-mode .hackathon-text h3 {
   -webkit-text-fill-color: transparent;
 }
 
+body.dark-mode .hackathon-text p {
+  color: #94A3B8;
+}
+
 body.dark-mode .hbadge {
-  background: rgba(255, 255, 255, 0.14);
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  color: #0F172A;
+  background: rgba(68, 82, 254, 0.22);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  color: #F1F5F9;
+}
+
+body.dark-mode .ieee-home-text h3 {
+  color: #F8FAFC;
+}
+
+body.dark-mode .ieee-home-text p {
+  color: #94A3B8;
+}
+
+body.dark-mode .ieee-home-card {
+  border-color: rgba(99, 102, 241, 0.28);
+}
+
+body.dark-mode .ieee-home-btn.outline {
+  background: rgba(15, 23, 42, 0.72);
+  color: #F1F5F9;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+body.dark-mode .ieee-home-btn.outline:hover {
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 /* Responsive Overrides */
