@@ -5,41 +5,53 @@
 
 :root {
   /* Sage & Sand Palette (60% Sand, 20% Deep Moss, 15% Sage, 5% Oat) */
-  --primary: #5E7A5B;         /* Sage — accent & buttons */
+  --primary: #5E7A5B;
+  /* Sage — accent & buttons */
   --primary-glow: rgba(94, 122, 91, 0.14);
-  --primary-hover: #4A6347;   /* Deeper Sage hover */
-  --secondary: #8A9A78;       /* Soft Herb Sage */
-  --bg-app: #F4F1EA;          /* Sand — primary background */
-  
+  --primary-hover: #4A6347;
+  /* Deeper Sage hover */
+  --secondary: #8A9A78;
+  /* Soft Herb Sage */
+  --bg-app: #F4F1EA;
+  /* Sand — primary background */
+
   /* Palette & Gradients */
-  --accent-purple: #6F7D63;   /* Olive Moss */
-  --accent-orange: #B08D57;   /* Warm Amber Oat */
-  --accent-green: #5E7A5B;    /* Sage */
-  --accent-pink: #9C836B;     /* Warm Clay Oat */
-  --text-main: #182218;       /* Rich Deep Moss ink — strong depth */
-  --text-muted: #243024;      /* Deep Moss body text — comfortable contrast */
-  --text-light: #354435;      /* Solid readable Moss for captions */
-  
+  --accent-purple: #6F7D63;
+  /* Olive Moss */
+  --accent-orange: #B08D57;
+  /* Warm Amber Oat */
+  --accent-green: #5E7A5B;
+  /* Sage */
+  --accent-pink: #9C836B;
+  /* Warm Clay Oat */
+  --text-main: #182218;
+  /* Rich Deep Moss ink — strong depth */
+  --text-muted: #243024;
+  /* Deep Moss body text — comfortable contrast */
+  --text-light: #354435;
+  /* Solid readable Moss for captions */
+
   /* Surface & Glassmorphic variables */
   --surface-base: rgba(244, 241, 234, 0.72);
   --surface-card: rgba(244, 241, 234, 0.28);
   --surface-sidebar: rgba(244, 241, 234, 0.56);
-  --border-color: rgba(217, 203, 179, 0.78); /* Oat #D9CBB3 */
+  --border-color: rgba(217, 203, 179, 0.78);
+  /* Oat #D9CBB3 */
   --border-glow: rgba(94, 122, 91, 0.14);
-  
+
   /* Shadow Systems */
   --shadow-sm: 0 2px 10px rgba(47, 58, 47, 0.05);
   --shadow-md: 0 8px 24px rgba(47, 58, 47, 0.09);
   --shadow-lg: 0 16px 40px rgba(47, 58, 47, 0.14);
   --shadow-glow: 0 8px 28px rgba(94, 122, 91, 0.24);
-  
+
   /* Border Radius */
   --radius-xs: 8px;
   --radius-sm: 12px;
   --radius-md: 16px;
   --radius-lg: 24px;
   --radius-xl: 32px;
-  
+
   /* Transitions */
   --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-normal: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
@@ -47,7 +59,9 @@
 }
 
 /* Base Reset & Typography */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -106,7 +120,12 @@ body {
 }
 
 /* Typography elements */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -845,12 +864,29 @@ a {
 }
 
 /* Gradients for Card Headers */
-.indigo-grad::before { background: linear-gradient(90deg, #5E7A5B, #2F3A2F) !important; }
-.cyan-grad::before { background: linear-gradient(90deg, #7A9476, #D9CBB3) !important; }
-.pink-grad::before { background: linear-gradient(90deg, #B5A07D, #5E7A5B) !important; }
-.green-grad::before { background: linear-gradient(90deg, #5E7A5B, #8FA88B) !important; }
-.orange-grad::before { background: linear-gradient(90deg, #C0A57B, #6F7D63) !important; }
-.purple-grad::before { background: linear-gradient(90deg, #2F3A2F, #5E7A5B) !important; }
+.indigo-grad::before {
+  background: linear-gradient(90deg, #5E7A5B, #2F3A2F) !important;
+}
+
+.cyan-grad::before {
+  background: linear-gradient(90deg, #7A9476, #D9CBB3) !important;
+}
+
+.pink-grad::before {
+  background: linear-gradient(90deg, #B5A07D, #5E7A5B) !important;
+}
+
+.green-grad::before {
+  background: linear-gradient(90deg, #5E7A5B, #8FA88B) !important;
+}
+
+.orange-grad::before {
+  background: linear-gradient(90deg, #C0A57B, #6F7D63) !important;
+}
+
+.purple-grad::before {
+  background: linear-gradient(90deg, #2F3A2F, #5E7A5B) !important;
+}
 
 /* Skills Page Specific Styles */
 .skills-section {
@@ -922,11 +958,35 @@ a {
   border: 1px solid var(--border-color);
 }
 
-.skill-tag.primary { background: var(--primary-glow); color: var(--primary); border-color: transparent; }
-.skill-tag.cyan { background: rgba(6, 182, 212, 0.1); color: var(--secondary); border-color: transparent; }
-.skill-tag.orange { background: rgba(255, 122, 0, 0.1); color: var(--accent-orange); border-color: transparent; }
-.skill-tag.green { background: rgba(16, 185, 129, 0.1); color: var(--accent-green); border-color: transparent; }
-.skill-tag.pink { background: rgba(236, 72, 153, 0.1); color: var(--accent-pink); border-color: transparent; }
+.skill-tag.primary {
+  background: var(--primary-glow);
+  color: var(--primary);
+  border-color: transparent;
+}
+
+.skill-tag.cyan {
+  background: rgba(6, 182, 212, 0.1);
+  color: var(--secondary);
+  border-color: transparent;
+}
+
+.skill-tag.orange {
+  background: rgba(255, 122, 0, 0.1);
+  color: var(--accent-orange);
+  border-color: transparent;
+}
+
+.skill-tag.green {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--accent-green);
+  border-color: transparent;
+}
+
+.skill-tag.pink {
+  background: rgba(236, 72, 153, 0.1);
+  color: var(--accent-pink);
+  border-color: transparent;
+}
 
 .skill-bars {
   display: flex;
@@ -1097,11 +1157,25 @@ body.dark-mode .company-logo {
   border-color: rgba(255, 255, 255, 0.18);
 }
 
-.purple-logo { background: linear-gradient(135deg, #5E7A5B, #4A6347); }
-.indigo-logo { background: linear-gradient(135deg, var(--primary), var(--accent-purple)); }
-.cyan-logo { background: linear-gradient(135deg, var(--secondary), #0ea5e9); }
-.orange-logo { background: linear-gradient(135deg, var(--accent-orange), #EF4444); }
-.green-logo { background: linear-gradient(135deg, var(--accent-green), #059669); }
+.purple-logo {
+  background: linear-gradient(135deg, #5E7A5B, #4A6347);
+}
+
+.indigo-logo {
+  background: linear-gradient(135deg, var(--primary), var(--accent-purple));
+}
+
+.cyan-logo {
+  background: linear-gradient(135deg, var(--secondary), #0ea5e9);
+}
+
+.orange-logo {
+  background: linear-gradient(135deg, var(--accent-orange), #EF4444);
+}
+
+.green-logo {
+  background: linear-gradient(135deg, var(--accent-green), #059669);
+}
 
 .tl-title-block h3 {
   font-size: 1.15rem;
@@ -1144,8 +1218,13 @@ body.dark-mode .company-logo {
   letter-spacing: 0.05em;
 }
 
-.tl-type.remote { color: var(--primary); }
-.tl-type.onsite { color: var(--accent-orange); }
+.tl-type.remote {
+  color: var(--primary);
+}
+
+.tl-type.onsite {
+  color: var(--accent-orange);
+}
 
 .tl-skills {
   display: flex;
@@ -1274,15 +1353,15 @@ body.dark-mode .company-logo {
   .page-title {
     font-size: 2.2rem;
   }
-  
+
   .page-hero {
     padding: 40px 24px;
   }
-  
+
   .projects-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .skills-categories {
     grid-template-columns: 1fr;
   }
@@ -1837,22 +1916,28 @@ body.dark-mode .company-logo {
    DARK THEME SYSTEM & ACCENT OVERRIDES (Deep Moss & Sage)
    ------------------------------------------------------------- */
 body.dark-mode {
-  --bg-app: #141B14;          /* Deep Moss base */
-  --primary: #93B88F;         /* Brighter Sage for dark surface */
+  --bg-app: #141B14;
+  /* Deep Moss base */
+  --primary: #93B88F;
+  /* Brighter Sage for dark surface */
   --primary-hover: #A8CAA4;
   --primary-glow: rgba(147, 184, 143, 0.20);
-  --secondary: #E6DDD0;       /* Warm Oat accent */
-  
-  --text-main: #FAF8F3;       /* Crisp Sand off-white */
-  --text-muted: #EAE2D6;      /* Rich readable Oat */
-  --text-light: #CED9CC;      /* Bright Sage mist */
-  
+  --secondary: #E6DDD0;
+  /* Warm Oat accent */
+
+  --text-main: #FAF8F3;
+  /* Crisp Sand off-white */
+  --text-muted: #EAE2D6;
+  /* Rich readable Oat */
+  --text-light: #CED9CC;
+  /* Bright Sage mist */
+
   --surface-base: rgba(24, 33, 24, 0.85);
   --surface-card: rgba(24, 33, 24, 0.36);
   --surface-sidebar: rgba(20, 27, 20, 0.72);
   --border-color: rgba(217, 203, 179, 0.28);
   --border-glow: rgba(122, 156, 118, 0.24);
-  
+
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
   --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.56);
@@ -1863,6 +1948,7 @@ body.dark-mode .nav-item .nav-label {
   background: #F4F1EA;
   color: #2F3A2F;
 }
+
 body.dark-mode .nav-item .nav-label::before {
   border-color: transparent #F4F1EA transparent transparent;
 }
@@ -1872,11 +1958,13 @@ body.dark-mode ::-webkit-scrollbar-track {
   background: rgba(20, 27, 20, 0.9);
   border-left: 1px solid rgba(217, 203, 179, 0.18);
 }
+
 body.dark-mode ::-webkit-scrollbar-thumb {
   background: linear-gradient(180deg, #7A9C76 0%, #4A6347 100%);
   border: 3px solid transparent;
   background-clip: content-box;
 }
+
 body.dark-mode ::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(180deg, #98BA94 0%, #5E7A5B 100%);
   border: 2px solid transparent;
@@ -1912,12 +2000,15 @@ body.dark-mode ::-webkit-scrollbar-thumb:hover {
 body.dark-mode .theme-toggle-btn .sun-icon {
   display: block;
 }
+
 body.dark-mode .theme-toggle-btn .moon-icon {
   display: none;
 }
+
 body:not(.dark-mode) .theme-toggle-btn .sun-icon {
   display: none;
 }
+
 body:not(.dark-mode) .theme-toggle-btn .moon-icon {
   display: block;
 }
@@ -2038,6 +2129,7 @@ body:not(.dark-mode) .theme-toggle-btn .moon-icon {
   .projects-layout {
     grid-template-columns: 1fr;
   }
+
   .projects-sidebar {
     position: static;
   }
@@ -2240,8 +2332,8 @@ body.dark-mode .ieee-btn-secondary:hover {
     grid-template-columns: 1fr;
     gap: 20px;
   }
+
   .ieee-publication-card {
     padding: 24px 20px;
   }
 }
-
