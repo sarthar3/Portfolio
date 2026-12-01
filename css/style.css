@@ -1297,10 +1297,7 @@ body.dark-mode .company-logo {
 }
 
 .contact-grid {
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 24px;
-  align-items: start;
+  display: block;
 }
 
 .contact-info {
@@ -1318,13 +1315,14 @@ body.dark-mode .company-logo {
 .contact-info p {
   font-size: 1.24rem;
   line-height: 1.6;
+  max-width: 780px;
 }
 
 .contact-links {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-top: 4px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+  margin-top: 6px;
 }
 
 .contact-link-card {

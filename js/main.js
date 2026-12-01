@@ -166,21 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // 5. Contact Form Mailto Handler
-  const contactForm = document.getElementById('contactForm');
-  if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('contact-name').value;
-      const email = document.getElementById('contact-email-input').value;
-      const subject = document.getElementById('contact-subject').value || 'Portfolio Contact';
-      const message = document.getElementById('contact-message').value;
-      const body = `Hi Tharun,\n\nMy name is ${name} (${email}).\n\n${message}`;
-      window.location.href = `mailto:sarveshtharun3388@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    });
-  }
-
-  // 6. Theme Toggle Logic
+  // 5. Theme Toggle Logic
   const themeToggle = document.getElementById('themeToggle');
   const themeToggleMobile = document.getElementById('themeToggleMobile');
 
