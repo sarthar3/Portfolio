@@ -4,16 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tharun R — Portfolio</title>
-  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png" />
-  <link rel="shortcut icon" href="img/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png?v=6.0.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png?v=6.0.0" />
+  <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192x192.png?v=6.0.0" />
+  <link rel="shortcut icon" href="img/favicon.ico?v=6.0.0" />
   <meta name="description" content="Portfolio of Tharun R — AI &amp; Data Science | Cloud &amp; DevOps | Full-Stack Developer based in Coimbatore, India." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=2.0.1" />
-  <link rel="stylesheet" href="css/home.css?v=2.0.1" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=6.0.0" />
+  <link rel="stylesheet" href="css/home.css?v=6.0.0" />
+  <link rel="stylesheet" href="css/about.css?v=6.0.0" />
+  <link rel="stylesheet" href="css/youtube.css?v=6.0.0" />
   <script>
     // Initialize theme as early as possible to prevent flash of light theme
     const savedTheme = localStorage.getItem('theme');
@@ -21,211 +23,151 @@
       document.documentElement.classList.add('dark-mode');
     }
   </script>
-  <link rel="stylesheet" href="css/effects.css" />
+  <link rel="stylesheet" href="css/effects.css?v=6.0.0" />
 </head>
 <body>
   <!-- Water Ripple Canvas -->
   <canvas id="ripple-canvas" data-bg="img/bg_home.png"></canvas>
   <div class="page-bg-overlay"></div>
+
   <!-- Custom Cursor -->
   <div id="custom-cursor"></div>
   <div id="cursor-dot"></div>
-  <!-- Sidebar Navigation -->
-  <nav class="sidebar" id="sidebar">
-    <div class="sidebar-links">
-      <a href="index.html" class="nav-item active" id="nav-home" title="Home">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-        <span class="nav-label">Home</span>
-      </a>
-      <a href="about.html" class="nav-item" id="nav-about" title="About">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
-        <span class="nav-label">About</span>
-      </a>
-      <a href="projects.html" class="nav-item" id="nav-projects" title="Projects">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-        <span class="nav-label">Projects</span>
-      </a>
-      <a href="experience.html" class="nav-item" id="nav-experience" title="Experience">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
-        <span class="nav-label">Experience</span>
-      </a>
-      <a href="youtube.html" class="nav-item" id="nav-youtube" title="YouTube">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
-        <span class="nav-label">YouTube</span>
-      </a>
-      <a href="contact.html" class="nav-item" id="nav-contact" title="Contact">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        <span class="nav-label">Contact</span>
-      </a>
-    </div>
-    <div class="sidebar-bottom">
-      <button class="theme-toggle-btn" id="themeToggle" title="Toggle Theme">
+
+  <!-- Unified Single-Page Top Navigation -->
+  <header class="top-nav" id="topNav">
+    <nav class="top-nav-links" aria-label="Primary Navigation">
+      <a href="#home" class="top-nav-link active" id="nav-home">Home</a>
+      <a href="#about" class="top-nav-link" id="nav-about">About</a>
+      <a href="#experience" class="top-nav-link" id="nav-experience">Experience</a>
+      <a href="#projects" class="top-nav-link" id="nav-projects">Projects</a>
+      <a href="#achievements" class="top-nav-link" id="nav-achievements">Achievements</a>
+      <a href="#youtube" class="top-nav-link" id="nav-youtube">Videos</a>
+      <a href="#contact" class="top-nav-link" id="nav-contact">Contact</a>
+    </nav>
+
+    <div class="top-nav-actions">
+      <button class="theme-toggle-btn" id="themeToggle" title="Toggle Theme" aria-label="Toggle Theme">
         <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
         <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       </button>
-      <a href="https://github.com/sarthar3" target="_blank" class="social-icon" title="GitHub">
+      <a href="https://github.com/sarthar3" target="_blank" rel="noopener" class="social-icon" title="GitHub" aria-label="GitHub">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
       </a>
-      <a href="https://linkedin.com/in/sarvesh-tharun" target="_blank" class="social-icon" title="LinkedIn">
+      <a href="https://linkedin.com/in/sarvesh-tharun" target="_blank" rel="noopener" class="social-icon" title="LinkedIn" aria-label="LinkedIn">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
       </a>
-    </div>
-  </nav>
-
-  <!-- Mobile Top Bar -->
-  <header class="mobile-header">
-    <div class="mobile-logo">Tharun R</div>
-    <div class="mobile-actions">
-      <button class="theme-toggle-btn mobile-theme-toggle" id="themeToggleMobile" aria-label="Toggle Theme">
-        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-      </button>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
+
   <div class="mobile-nav-overlay" id="mobileNavOverlay">
-    <nav class="mobile-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      
-      <a href="experience.html">Experience</a>
-      <a href="youtube.html">YouTube</a>
-      <a href="contact.html">Contact</a>
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#youtube">Videos</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 
-  <!-- Main Content -->
+  <!-- Main Single-Page Content -->
   <main class="main-content" id="main-content">
 
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="hero-bg-orbs">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
-      </div>
-      <div class="hero-grid-lines"></div>
+    <!-- ==================== HERO & HIGHLIGHTS ==================== -->
+    <section id="home" class="scroll-section section-block">
+      <div class="hero-section">
+        <div class="hero-bg-orbs">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+        </div>
+        <div class="hero-grid-lines"></div>
 
-      <div class="hero-left">
-        <h1 class="hero-title animate-fade-up" style="animation-delay:0.2s">
-          Hi, I'm <span class="name-highlight">Tharun R</span>
-        </h1>
+        <div class="hero-left">
+          <h1 class="hero-title animate-fade-up" style="animation-delay:0.2s">
+            Hi, I'm <span class="name-highlight">Tharun R</span>
+          </h1>
 
-        <div class="hero-roles animate-fade-up" style="animation-delay:0.35s">
-          <span class="role-static">I build</span>
-          <div class="role-carousel">
-            <span class="role-item active">AI &amp; ML Solutions</span>
-            <span class="role-item">Cloud &amp; DevOps Systems</span>
-            <span class="role-item">Full-Stack Applications</span>
-            <span class="role-item">Data Pipelines</span>
+          <div class="hero-roles animate-fade-up" style="animation-delay:0.35s">
+            <span class="role-static">I build</span>
+            <div class="role-carousel">
+              <span class="role-item active">AI &amp; ML Solutions</span>
+              <span class="role-item">Cloud &amp; DevOps Systems</span>
+              <span class="role-item">Full-Stack Applications</span>
+              <span class="role-item">Data Pipelines</span>
+            </div>
+          </div>
+
+          <p class="hero-desc animate-fade-up" style="animation-delay:0.5s">
+            Final Year B.Tech student in AI &amp; Data Science at Dr. NGP Institute of Technology.
+            Passionate about building end-to-end AI-powered platforms, cloud-native systems, and
+            data pipelines that solve real-world problems.
+          </p>
+
+          <div class="hero-cta animate-fade-up" style="animation-delay:0.65s">
+            <a href="#projects" class="btn-primary" id="hero-view-projects">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn-secondary" id="hero-contact">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-stats animate-fade-up" style="animation-delay:0.8s">
+            <div class="stat-item">
+              <span class="stat-num" data-target="15">0</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="5">0</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="5">0</span>
+              <span class="stat-label">Hackathons</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="9">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
           </div>
         </div>
 
-        <p class="hero-desc animate-fade-up" style="animation-delay:0.5s">
-          Final Year B.Tech student in AI &amp; Data Science at Dr. NGP Institute of Technology. 
-          Passionate about building end-to-end AI-powered platforms, cloud-native systems, and 
-          data pipelines that solve real-world problems.
-        </p>
-
-        <div class="hero-cta animate-fade-up" style="animation-delay:0.65s">
-          <a href="projects.html" class="btn-primary" id="hero-view-projects">
-            <span>View Projects</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="contact.html" class="btn-secondary" id="hero-contact">
-            <span>Get in Touch</span>
-          </a>
-        </div>
-
-        <div class="hero-stats animate-fade-up" style="animation-delay:0.8s">
-          <div class="stat-item">
-            <span class="stat-num" data-target="15">0</span>
-            <span class="stat-label">Projects Built</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-num" data-target="5">0</span>
-            <span class="stat-label">Internships</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-num" data-target="5">0</span>
-            <span class="stat-label">Hackathons</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-num" data-target="9">0</span>
-            <span class="stat-label">Certifications</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-right animate-fade-left" style="animation-delay:0.4s">
-        <div class="hero-card-cluster">
-          <!-- Profile Card -->
-          <div class="profile-card">
-            <div class="profile-avatar">
-              <div class="avatar-ring"></div>
-              <div class="avatar-inner" style="background: transparent; overflow: hidden; padding: 0;">
-                <img src="img/profile.jpg" alt="Tharun R" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+        <div class="hero-right animate-fade-left" style="animation-delay:0.4s">
+          <div class="hero-card-cluster">
+            <!-- Profile Card -->
+            <div class="profile-card">
+              <div class="profile-avatar">
+                <div class="avatar-inner" style="background: transparent; overflow: hidden; padding: 0;">
+                  <img src="img/profile.jpg" alt="Tharun R" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+                </div>
               </div>
-            </div>
-            <div class="profile-info">
-              <h3>Tharun R</h3>
-              <p>AI &amp; Data Science Student</p>
-              <div class="profile-location">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <span>Coimbatore, India</span>
+              <div class="profile-info">
+                <h3>Tharun R</h3>
+                <p>AI &amp; Data Science Student</p>
+                <div class="profile-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>Coimbatore, India</span>
+                </div>
               </div>
             </div>
           </div>
-
-          <!-- Tech Stack Card -->
-          <div class="tech-float-card card-top-right">
-            <div class="card-header-mini">Tech Stack</div>
-            <div class="tech-bubbles">
-              <span class="tech-bubble">Python</span>
-              <span class="tech-bubble accent">AWS</span>
-              <span class="tech-bubble">React</span>
-              <span class="tech-bubble accent">FastAPI</span>
-              <span class="tech-bubble">Docker</span>
-              <span class="tech-bubble">LangChain</span>
-              <span class="tech-bubble">TypeScript</span>
-              <span class="tech-bubble accent">RAG</span>
-            </div>
-          </div>
-
-          <!-- Activity Card -->
-          <div class="activity-float-card card-bottom-left">
-            <div class="card-header-mini">Recent Activity</div>
-            <div class="activity-items">
-              <div class="activity-item">
-                <span class="activity-dot green"></span>
-                <span>Katomaran Hackathon finalist</span>
-              </div>
-              <div class="activity-item">
-                <span class="activity-dot blue"></span>
-                <span>AMD x LabLab.ai Hackathon</span>
-              </div>
-              <div class="activity-item">
-                <span class="activity-dot purple"></span>
-                <span>DevOps Intern @ Sparklehood</span>
-              </div>
-            </div>
-          </div>
-
         </div>
       </div>
-    </section>
 
-    <!-- Quick Highlights -->
-    <section class="highlights-section">
-      <div class="section-inner">
+      <!-- Quick Highlights -->
+      <div class="highlights-section">
         <div class="highlights-grid">
-          <a href="experience.html" class="highlight-card" id="hl-experience">
+          <a href="#experience" class="highlight-card" id="hl-experience">
             <div class="hl-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
             </div>
@@ -236,7 +178,7 @@
             <svg class="hl-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
 
-          <a href="projects.html" class="highlight-card" id="hl-projects">
+          <a href="#projects" class="highlight-card" id="hl-projects">
             <div class="hl-icon accent">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
             </div>
@@ -247,7 +189,7 @@
             <svg class="hl-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
 
-          <a href="about.html" class="highlight-card" id="hl-about">
+          <a href="#achievements" class="highlight-card" id="hl-about">
             <div class="hl-icon orange">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
@@ -261,144 +203,1384 @@
       </div>
     </section>
 
-    <!-- Featured Projects Preview -->
-    <section class="featured-section">
-      <div class="section-inner">
+    <!-- ==================== ABOUT & EDUCATION ==================== -->
+    <section id="about" class="scroll-section section-block">
+      <div class="section-header">
+        <div class="section-tag">About Me</div>
+        <h2 class="section-title">The Story Behind the Code</h2>
+        <p class="section-sub">Building tomorrow's solutions, one commit at a time</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Profile -->
+        <div class="about-profile animate-fade-right">
+          <div class="about-avatar-card">
+            <div class="about-avatar" style="background: transparent; overflow: hidden; padding: 0;">
+              <img src="img/profile.jpg" alt="Tharun R" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" />
+            </div>
+            <div class="about-avatar-glow"></div>
+          </div>
+          <div class="about-quick-info">
+            <div class="quick-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Coimbatore, India</span>
+            </div>
+            <div class="quick-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>sarveshtharun3388@gmail.com</span>
+            </div>
+            <div class="quick-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.25 2 2 0 0 1 3.57 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+91 7845986796</span>
+            </div>
+            <div class="quick-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>25/ 04/ 2006</span>
+            </div>
+          </div>
+          <a href="Resume.pdf" target="_blank" rel="noopener" class="btn-primary full-width" id="about-download-resume">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>View Resume</span>
+          </a>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="about-content animate-fade-left">
+          <div class="about-bio">
+            <h2>Professional Summary</h2>
+            <p>I'm a <strong>Final Year B.Tech student</strong> in <strong>AI &amp; Data Science</strong> at Dr. NGP Institute of Technology, Coimbatore. With a passion for building end-to-end systems, I've developed hands-on expertise across machine learning, data preprocessing, full-stack web development, cloud computing, and DevOps automation.</p>
+            <p>From competing in <strong>72-hour hackathons</strong> to building production-ready AI platforms, I thrive at the intersection of <strong>intelligent systems and engineering rigor</strong>. I'm highly adaptable, a fast learner, and a strong team collaborator — actively seeking internship and full-time opportunities.</p>
+            <div class="about-domain-tags">
+              <span>AI / Machine Learning</span>
+              <span>LLM &amp; RAG Systems</span>
+              <span>Cloud &amp; DevOps</span>
+              <span>Data Engineering</span>
+              <span>Full-Stack Web</span>
+            </div>
+          </div>
+
+          <div class="education-block">
+            <h2>Education</h2>
+            <div class="edu-timeline">
+              <div class="edu-item">
+                <div class="edu-dot edu-dot-primary"></div>
+                <div class="edu-body">
+                  <div class="edu-degree">B.Tech — Artificial Intelligence &amp; Data Science</div>
+                  <div class="edu-school">Dr. NGP Institute of Technology, Coimbatore</div>
+                  <div class="edu-meta">
+                    <span class="edu-year">2023 – 2027</span>
+                    <span class="edu-cgpa">CGPA: 70% (up to 5th Sem)</span>
+                  </div>
+                </div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-dot edu-dot-accent"></div>
+                <div class="edu-body">
+                  <div class="edu-degree">Diploma in Computer Programming</div>
+                  <div class="edu-school">IFC-INFOTECH Computer Education, Bhavani</div>
+                  <div class="edu-meta">
+                    <span class="edu-year">Apr – Jul 2023</span>
+                    <span class="edu-cgpa">First Class</span>
+                  </div>
+                </div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-dot edu-dot-muted"></div>
+                <div class="edu-body">
+                  <div class="edu-degree">Senior Secondary (10th &amp; 12th Standard)</div>
+                  <div class="edu-school">SSM Central School (CBSE), Namakkal, Tamil Nadu</div>
+                  <div class="edu-meta">
+                    <span class="edu-year">2018 – 2023</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section id="experience" class="scroll-section section-block">
+      <div class="section-header">
+        <div class="section-tag">Work History</div>
+        <h2 class="section-title">Experience</h2>
+        <p class="section-sub">Internships, roles, and real-world impact</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Plankton Technology (Sparklehood) -->
+        <div class="timeline-item animate-fade-up">
+          <div class="timeline-dot purple-dot"></div>
+          <div class="timeline-connector"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="tl-left">
+                <div class="company-logo"><img src="img/companies/sparklehood_icon.png" alt="Sparklehood Logo" /></div>
+                <div class="tl-title-block">
+                  <h3>DevOps &amp; Cloud AI Engineer Intern</h3>
+                  <div class="company-name">PLANKTON TECHNOLOGY PVT. LTD. (SPARKLEHOOD)</div>
+                </div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">2026 – Present</span>
+                <span class="tl-type remote">Remote</span>
+              </div>
+            </div>
+            <div class="tl-skills">
+              <span>LLM Distillation (DaaS)</span><span>AWS / Azure / GCP</span><span>Terraform</span><span>CI/CD</span><span>FastAPI</span><span>Full-Stack</span><span>Admin CRM</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Building an enterprise LLM Cost Optimization &amp; Distillation-as-a-Service (DaaS) platform using Teacher-Student models (GPT-4o/Claude supervising Qwen-2.5-1.5B and Llama-3.2-1B) with Generalized Knowledge Distillation (GKD) to cut inference and operational costs for IT clients across Cloud Ops, FinOps, and WinOps</li>
+              <li>Driving multi-cloud vertical expansion across AWS, Azure, and Google Cloud (GCP) through cloud partnership programs, architecting automated resource hygiene, cost governance, and infrastructure provisioning</li>
+              <li>Architected and developed the complete commercial portal and internal administrative CRM for <strong><a href="https://igp.sparklehood.com" target="_blank" rel="noopener" style="color:var(--primary);text-decoration:underline;">igp.sparklehood.com</a></strong>, powering India's EV charging operations, lead pipelines, and station lifecycle management</li>
+              <li>Engineered automated CI/CD deployment pipelines on AWS using GitHub Actions and Jenkins, provisioning scalable IaC with Terraform and Nginx reverse proxy load balancers</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bluestocks Fintech -->
+        <div class="timeline-item animate-fade-up" style="animation-delay:.1s">
+          <div class="timeline-dot indigo-dot"></div>
+          <div class="timeline-connector"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="tl-left">
+                <div class="company-logo"><img src="img/companies/bluestock.png" alt="Bluestock Fintech Logo" /></div>
+                <div class="tl-title-block">
+                  <h3>Software Developer Engineer Intern</h3>
+                  <div class="company-name">BLUESTOCKS FINTECH</div>
+                </div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">Jan 2026 – Feb 2026</span>
+                <span class="tl-type remote">Remote</span>
+              </div>
+            </div>
+            <div class="tl-skills">
+              <span>REST API</span><span>Backend Frameworks</span><span>Web Development</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Contributed to software development and REST API integration using backend frameworks</li>
+              <li>Developed a web application to filter and segment customers based on personalized needs and criteria</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GaoTek Inc. -->
+        <div class="timeline-item animate-fade-up" style="animation-delay:.15s">
+          <div class="timeline-dot cyan-dot"></div>
+          <div class="timeline-connector"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="tl-left">
+                <div class="company-logo"><img src="img/companies/gaotek.png" alt="GAO Tek Inc. Logo" /></div>
+                <div class="tl-title-block">
+                  <h3>Business Development Intern</h3>
+                  <div class="company-name">GaoTek Inc.</div>
+                </div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">Dec 2025</span>
+                <span class="tl-type remote">Remote</span>
+              </div>
+            </div>
+            <div class="tl-skills">
+              <span>Apollo.io CRM</span><span>Market Research</span><span>Business Dev</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Assisted in business development, market research, and competitive analysis activities</li>
+              <li>Supported client outreach and pipeline management using Apollo.io CRM tooling</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Accent Techno Soft -->
+        <div class="timeline-item animate-fade-up" style="animation-delay:.2s">
+          <div class="timeline-dot orange-dot"></div>
+          <div class="timeline-connector"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="tl-left">
+                <div class="company-logo"><img src="img/companies/ats-square.png" alt="Accent Techno Soft Logo" /></div>
+                <div class="tl-title-block">
+                  <h3>Cloud Computing Intern</h3>
+                  <div class="company-name">Accent Techno Soft</div>
+                </div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">2024 · 15 Days</span>
+                <span class="tl-type onsite">On-site</span>
+              </div>
+            </div>
+            <div class="tl-skills">
+              <span>AWS EC2</span><span>S3</span><span>IAM</span><span>Cloud Infrastructure</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Completed an intensive 15-day cloud computing program with hands-on lab exercises</li>
+              <li>Gained practical exposure to cloud infrastructure concepts and deployment on AWS (EC2, S3, IAM)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- TechnoHacks Solutions -->
+        <div class="timeline-item animate-fade-up" style="animation-delay:.25s">
+          <div class="timeline-dot green-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="tl-left">
+                <div class="company-logo"><img src="img/companies/technohacks.png" alt="TechnoHacks Solutions Logo" /></div>
+                <div class="tl-title-block">
+                  <h3>Web Development Intern</h3>
+                  <div class="company-name">TechnoHacks Solutions Pvt. Ltd</div>
+                </div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">May 2024</span>
+                <span class="tl-type remote">Remote</span>
+              </div>
+            </div>
+            <div class="tl-skills">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Agile</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Developed and maintained responsive web pages using HTML, CSS, and JavaScript</li>
+              <li>Delivered user-friendly, cross-browser web interfaces in a collaborative agile environment</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESEARCH & PROJECTS ==================== -->
+    <section id="projects" class="scroll-section section-block">
+      <div class="section-header">
+        <div class="section-tag">My Work</div>
+        <h2 class="section-title">Projects &amp; Research</h2>
+        <p class="section-sub">End-to-end systems from AI to DevOps to AR</p>
+      </div>
+
+      <!-- IEEE Research Publication & Certificate -->
+      <div class="ieee-publication-section" id="ieee-publication">
+        <div class="ieee-publication-card animate-fade-up">
+          <div class="ieee-accent-bar"></div>
+          <div class="ieee-card-grid">
+            <div class="ieee-card-main">
+              <div class="ieee-badges">
+                <span class="ieee-badge primary">IEEE Conference Paper</span>
+                <span class="ieee-badge">ICCWN 2026</span>
+                <span class="ieee-badge">IEEE Maharashtra Section</span>
+                <span class="ieee-badge">Nov 23–24, 2026</span>
+              </div>
+              <h2 class="ieee-title">ZyraMesh: Trust-Calibrated Dual-Graph Agent Team Formation with Uncertainty-Gated Re-Orchestration for Open Agent Marketplaces</h2>
+              <p class="ieee-meta">
+                <strong>Authors:</strong> Tharun R, Naveen B, Riya Sebastian, Ms. S. Biruntha &nbsp;·&nbsp;
+                <span>Dept. of AI &amp; Data Science, Dr. N.G.P. Institute of Technology, Coimbatore</span>
+              </p>
+              <p class="ieee-venue">
+                Presented at the <strong>2026 International Conference on Computing, Communication and Wireless Networks (ICCWN 2026)</strong>, S.V.C.E.T.
+              </p>
+              <p class="ieee-abstract">
+                Introduces a trust-calibrated dual-graph orchestration framework combining a Task Dependency Graph (TDG) and an Agent Capability-Trust Graph (ACTG) with uncertainty-gated selective verification and runtime re-orchestration for open AI-agent marketplaces.
+              </p>
+              <div class="ieee-metrics">
+                <span class="ieee-metric">91.8% Workflow Success</span>
+                <span class="ieee-metric">4.1% Calibration Error (ECE)</span>
+                <span class="ieee-metric">3.9% Failure Propagation</span>
+                <span class="ieee-metric">29.5% Cost &amp; 29.7% Latency Cut</span>
+              </div>
+            </div>
+            <div class="ieee-card-actions">
+              <div class="ieee-doc-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                <span>Paper &amp; Certificate</span>
+              </div>
+              <a href="docs/ZyraMesh_IEEE_Paper.pdf" target="_blank" rel="noopener" class="ieee-btn ieee-btn-primary" id="ieee-paper-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                <span>View IEEE Paper (PDF)</span>
+              </a>
+              <a href="docs/ICCWN_2026_Certificate_Tharun_R.pdf" target="_blank" rel="noopener" class="ieee-btn ieee-btn-secondary" id="ieee-cert-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                <span>View Certificate (PDF)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-section">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+          <button class="filter-btn" data-filter="ai" id="filter-ai">AI / ML</button>
+          <button class="filter-btn" data-filter="devops" id="filter-devops">DevOps / Cloud</button>
+          <button class="filter-btn" data-filter="fullstack" id="filter-fullstack">Full-Stack</button>
+          <button class="filter-btn" data-filter="data" id="filter-data">Data</button>
+          <button class="filter-btn" data-filter="security" id="filter-security">Security</button>
+        </div>
+      </div>
+
+      <!-- Projects Grid + Live Deployments Sidebar -->
+      <div class="projects-layout">
+        <div class="projects-main">
+          <div class="projects-grid" id="projectsGrid">
+
+            <!-- Ticket Summarization DaaS -->
+            <div class="project-card animate-fade-up" data-tags="ai devops" id="ticket-daas">
+              <div class="project-card-header purple-grad">
+                <div class="project-card-icon" style="background:linear-gradient(135deg,#5E7A5B,#2F3A2F);">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">LLM Distillation</span>
+                  <span class="proj-badge">Cost Optimization</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>Ticket Summarization DaaS — LLM Cost Optimizer</h3>
+                <p>Production-grade Distillation-as-a-Service (DaaS) pipeline cutting LLM inference costs for enterprise IT clients (Cloud Ops, FinOps, WinOps). Employs Teacher-Student distillation (GPT-4o, Claude 3.5 Sonnet supervising Qwen-2.5-1.5B / Llama-3.2-1B) via SFT with LoRA adapters and Generalized Knowledge Distillation (GKD).</p>
+                <div class="project-tech">
+                  <span>Python</span><span>FastAPI</span><span>PyTorch</span><span>LoRA / PEFT</span><span>Hugging Face</span><span>Generalized Knowledge Distillation (GKD)</span><span>Docker</span><span>Quantization</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>7-phase production pipeline: baseline evaluation, SFT training, automated failure auditing, teacher supervision, GKD training, and quantized deployment (INT8/4)</li>
+                  <li>Slashes operational token and latency costs while sustaining high ROUGE-L summarization quality and low P95 latency</li>
+                  <li>Complete production REST API with FastAPI, health readiness probes, Docker multi-stage build, and operational /metrics monitoring</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <a href="https://github.com/sarthar3/Ticket_Summarization_DaaS" target="_blank" rel="noopener" class="proj-link" id="proj-daas-gh">GitHub →</a>
+                  <span style="font-size:0.8rem;color:var(--text-muted);font-weight:600;">DaaS Architecture</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- IGP by Sparklehood -->
+            <div class="project-card animate-fade-up" data-tags="fullstack devops" id="igp-sparklehood" style="animation-delay:.05s">
+              <div class="project-card-header cyan-grad">
+                <div class="project-card-icon" style="background:linear-gradient(135deg,#7A9476,#5E7A5B);">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">Production CRM</span>
+                  <span class="proj-badge">Company Platform</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>IGP by Sparklehood — EV Platform &amp; Admin CRM</h3>
+                <p>Complete commercial EV infrastructure web portal and custom administrative CRM designed and built end-to-end for Sparklehood (Plankton Technology Pvt. Ltd.). Powers India's EV charging station network across 500+ cities with automated customer onboarding and dynamic station management.</p>
+                <div class="project-tech">
+                  <span>React</span><span>Node.js</span><span>Express</span><span>CRM Architecture</span><span>REST API</span><span>PostgreSQL</span><span>Cloud Hosting</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Entire front-end and administrative CRM designed and developed from scratch for operational efficiency</li>
+                  <li>Comprehensive administrative control panel managing charging station installations, maintenance tickets, and customer lead flows</li>
+                  <li>Scalable cloud deployment supporting high-availability user traffic across nationwide metropolitan hubs</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <a href="https://igp.sparklehood.com" target="_blank" rel="noopener" class="proj-link" id="proj-igp-live" style="color:var(--secondary);">Live Website (igp.sparklehood.com) →</a>
+                  <span style="font-size:0.8rem;color:var(--text-muted);font-weight:600;">Enterprise CRM</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ShortLQ -->
+            <div class="project-card animate-fade-up" data-tags="fullstack data" id="shortlq">
+              <div class="project-card-header pink-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                  </svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">Full-Stack</span>
+                  <span class="proj-badge">Katomaran Hackathon</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>ShortLQ</h3>
+                <p>Comprehensive URL Shortener and click analytics platform built for the Katomaran Hackathon. Supports custom aliases, expiring links, secure user authentication (signup/login) with hashed passwords, QR code generation, and interactive charts tracking visitor geolocations, devices, and daily click counts.</p>
+                <div class="project-tech">
+                  <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB Atlas</span><span>Chart.js</span><span>REST API</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Detailed analytics dashboard showing visitor browser, device, and location metrics</li>
+                  <li>QR Code generation, destination URL editing, and link expiry options</li>
+                  <li>Hashed user authentication (signup/login) and secure dashboard access</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <a href="https://github.com/sarthar3/ShortLQ" target="_blank" rel="noopener" class="proj-link" id="proj-shortlq-gh">GitHub →</a>
+                  <a href="https://shortlq.netlify.app" target="_blank" rel="noopener" class="proj-link" id="proj-shortlq-live" style="color:var(--secondary);">Live Demo →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shakthi Travels -->
+            <div class="project-card animate-fade-up" data-tags="fullstack" id="shakthi-travels">
+              <div class="project-card-header green-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="1" y="3" width="22" height="13" rx="2" ry="2"/>
+                    <line x1="12" y1="21" x2="12" y2="16"/>
+                    <line x1="4" y1="21" x2="20" y2="21"/>
+                  </svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">Client Project</span>
+                  <span class="proj-badge">Full-Stack</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>Shakthi Travels</h3>
+                <p>A full-stack tourist bus booking application custom-built and deployed for a client. Features a secure customer reservation portal and an administrative dashboard for bus scheduling, booking approvals, and passenger list management.</p>
+                <div class="project-tech">
+                  <span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Render</span><span>Hostinger</span><span>Cronjob</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Custom administrative portal for booking approvals and scheduler controls</li>
+                  <li>Automated uptime cronjob to bypass cold-start delays on hosting</li>
+                  <li>Relational database storage using PostgreSQL for transactions and users</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <a href="https://github.com/sarthar3/shakthi-travels" target="_blank" rel="noopener" class="proj-link" id="proj-shakthi-gh">GitHub →</a>
+                  <a href="https://www.shakthitravels.in" target="_blank" rel="noopener" class="proj-link" id="proj-shakthi-live" style="color:var(--secondary);">Live Demo →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- CodeSentinel -->
+            <div class="project-card animate-fade-up" data-tags="ai fullstack" id="codesentinel">
+              <div class="project-card-header indigo-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">AI Platform</span>
+                  <span class="proj-badge">Full-Stack</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>CodeSentinel DP</h3>
+                <p>AI-Powered Developer Lifecycle Platform integrating 13 AI-driven features — code analysis, QA generation, CI/CD pipeline correction, incident debugging, and a RAG-based chatbot with voice interaction.</p>
+                <div class="project-tech">
+                  <span>Python</span><span>FastAPI</span><span>React</span><span>ChromaDB</span><span>LangChain</span><span>Groq API</span><span>RAG</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>13 integrated AI-driven developer tools in one platform</li>
+                  <li>RAG-based chatbot with voice interaction — hallucination-free</li>
+                  <li>Code analysis, QA generation &amp; CI/CD pipeline auto-correction</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/CodeSentinel-DP" target="_blank" rel="noopener" class="proj-link" id="proj-codesentinel-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- NexusGuard-AI -->
+            <div class="project-card animate-fade-up" data-tags="ai security" id="nexusguard" style="animation-delay:.1s">
+              <div class="project-card-header" style="position:relative;">
+                <div style="position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#2F3A2F,#B08D57);"></div>
+                <div class="project-card-icon" style="background:linear-gradient(135deg,#2F3A2F,#5E7A5B);">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">AI Security</span>
+                  <span class="proj-badge">SDN / Network</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>NexusGuard-AI</h3>
+                <p>Autonomous AI-Driven Intrusion Detection and Mitigation System (IDS) for Software-Defined Networks (SDN). Uses ML/DL models to detect network anomalies and automatically respond to threats in real-time.</p>
+                <div class="project-tech">
+                  <span>Python</span><span>Mininet</span><span>Ryu SDN</span><span>Machine Learning</span><span>Deep Learning</span><span>Network Security</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Autonomous threat detection and mitigation in SDN environments</li>
+                  <li>ML-based anomaly detection with real-time network response</li>
+                  <li>Mininet + Ryu controller integration for network simulation</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/NexusGuard-AI" target="_blank" rel="noopener" class="proj-link" id="proj-nexusguard-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- CI/CD Pipeline -->
+            <div class="project-card animate-fade-up" data-tags="devops" id="cicd" style="animation-delay:.15s">
+              <div class="project-card-header cyan-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">DevOps</span>
+                  <span class="proj-badge">Cloud</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>Cloud DevOps CI/CD Pipeline</h3>
+                <p>Fully automated CI/CD pipeline on AWS using GitHub Actions and Jenkins. Infrastructure as Code with Terraform — provisioning VPC, EC2, security groups, and load balancers. Nginx reverse proxy with monitoring.</p>
+                <div class="project-tech">
+                  <span>AWS</span><span>Docker</span><span>Terraform</span><span>GitHub Actions</span><span>Jenkins</span><span>Kubernetes</span><span>Nginx</span><span>Linux</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Reduced manual deployment effort with continuous delivery workflows</li>
+                  <li>Version-controlled IaC with Terraform for reproducible environments</li>
+                  <li>Nginx load balancer for multi-tier application routing</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/Cloud-DevOps-CI-CD" target="_blank" rel="noopener" class="proj-link" id="proj-cicd-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- RocDoc -->
+            <div class="project-card animate-fade-up" data-tags="ai fullstack" id="rocdoc" style="animation-delay:.2s">
+              <div class="project-card-header indigo-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">RAG AI</span>
+                  <span class="proj-badge">AMD Hackathon</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>RocDoc — Private AI Document Assistant</h3>
+                <p>Private AI document assistant built for the AMD x LabLab.ai Hackathon. Upload PDFs, Markdown and text files, ask natural language questions, receive citation-grounded responses with live AMD GPU telemetry.</p>
+                <div class="project-tech">
+                  <span>FastAPI</span><span>Next.js</span><span>ChromaDB</span><span>PyTorch</span><span>Groq API</span><span>RAG</span><span>WebSockets</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Real-time AMD GPU telemetry dashboard via WebSockets</li>
+                  <li>Ephemeral session management with citation-grounded RAG</li>
+                  <li>Stable split-stack deployment on Render platform</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/RocDoc" target="_blank" rel="noopener" class="proj-link" id="proj-rocdoc-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- Virtual Try-On -->
+            <div class="project-card animate-fade-up" data-tags="fullstack" id="tryon" style="animation-delay:.25s">
+              <div class="project-card-header pink-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">AR / WebAR</span>
+                  <span class="proj-badge">Mobile</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>Virtual Try-On (AR)</h3>
+                <p>WebAR application for virtual clothing try-on with photo/video capture and manual clothing adjustment. Converted to Android APK for mobile reach.</p>
+                <div class="project-tech">
+                  <span>JavaScript</span><span>Three.js</span><span>Flask</span><span>WebAR</span><span>Android APK</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Real-time AR clothing overlay using Three.js and WebAR</li>
+                  <li>Photo/video capture with manual adjustment controls</li>
+                  <li>Packaged as Android APK for mobile distribution</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/Virtual-Try-On-AR" target="_blank" rel="noopener" class="proj-link" id="proj-tryon-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- NLP-based-Projects -->
+            <div class="project-card animate-fade-up" data-tags="ai data" id="nlp-projects" style="animation-delay:.3s">
+              <div class="project-card-header orange-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">NLP</span>
+                  <span class="proj-badge">3 Tools</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>NLP-based Projects (3-in-1)</h3>
+                <p>Collection of 3 NLP tools: Medical Notes Classifier (clinical categorization), Financial News Summarizer (market sentiment), and Contract Details Segregator (legal clause extraction).</p>
+                <div class="project-tech">
+                  <span>Python</span><span>NLP</span><span>Transformers</span><span>Scikit-learn</span><span>NLTK</span><span>Hugging Face</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Medical Notes Classifier with multi-label classification</li>
+                  <li>Financial News Summarizer with sentiment analysis</li>
+                  <li>Contract Details Segregator for legal document parsing</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/NLP-based-Projects" target="_blank" rel="noopener" class="proj-link" id="proj-nlp-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- Animal Disease Prediction -->
+            <div class="project-card animate-fade-up" data-tags="ai" id="animal-disease" style="animation-delay:.35s">
+              <div class="project-card-header green-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">ML</span>
+                  <span class="proj-badge">Flask</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>Animal Disease Prediction System</h3>
+                <p>Flask + Random Forest ML application to predict animal diseases based on symptoms, breed, and animal type. Features an intuitive frontend for data input and result visualization.</p>
+                <div class="project-tech">
+                  <span>Python</span><span>Flask</span><span>Random Forest</span><span>Scikit-learn</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Symptom-based disease prediction with Random Forest classifier</li>
+                  <li>Supports multiple animal types and breeds</li>
+                  <li>Clean visualization of diagnosis results</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/Animal-Disease-Prediction" target="_blank" rel="noopener" class="proj-link" id="proj-animal-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- Exploratory Data Analytics -->
+            <div class="project-card animate-fade-up" data-tags="data" id="eda-tool" style="animation-delay:.4s">
+              <div class="project-card-header purple-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">Data Science</span>
+                  <span class="proj-badge">Visualization</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>Exploratory Data Analytics Tool</h3>
+                <p>Data preprocessing and visualization tool with integrated linear and logistic regression visualizations for actionable data insights and analysis.</p>
+                <div class="project-tech">
+                  <span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Scikit-learn</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Automated EDA with statistical summaries</li>
+                  <li>Regression visualization with Matplotlib</li>
+                  <li>Modular preprocessing pipeline</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3" target="_blank" rel="noopener" class="proj-link" id="proj-eda-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- Multi-Cloud-Cost-Hygiene-Automation -->
+            <div class="project-card animate-fade-up" data-tags="devops data" id="cloud-hygiene" style="animation-delay:.45s">
+              <div class="project-card-header cyan-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">Cloud Cost</span>
+                  <span class="proj-badge">DevOps</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>Multi-Cloud Cost Hygiene &amp; Automation</h3>
+                <p>DevOps automation engine to provision AWS-like infrastructure locally using Terraform and LocalStack, scanning for wasteful, unattached, or high-cost cloud resources.</p>
+                <div class="project-tech">
+                  <span>Terraform</span><span>LocalStack</span><span>AWS</span><span>Python (Boto3)</span><span>DevOps</span><span>IaC</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Simulated local AWS architecture with LocalStack for offline testing</li>
+                  <li>Automated resource hygiene audit to identify unattached EBS and idle instances</li>
+                  <li>CI/CD check automation for pre-deployment cost guardrails</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/Multi-Cloud-Cost-Hygiene-Automation" target="_blank" rel="noopener" class="proj-link" id="proj-hygiene-gh">GitHub →</a>
+              </div>
+            </div>
+
+            <!-- Resqon -->
+            <div class="project-card animate-fade-up" data-tags="fullstack" id="resqon" style="animation-delay:.5s">
+              <div class="project-card-header pink-grad">
+                <div class="project-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div class="project-card-badges">
+                  <span class="proj-badge">TypeScript</span>
+                  <span class="proj-badge">Disaster Response</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <h3>Resqon — Disaster &amp; Emergency Management</h3>
+                <p>Crisis response and disaster relief communication platform connecting emergency rescue squads, volunteers, and affected citizens with real-time updates.</p>
+                <div class="project-tech">
+                  <span>TypeScript</span><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
+                </div>
+                <ul class="project-bullets">
+                  <li>Real-time communication and location-tagged relief requests</li>
+                  <li>Automatic volunteer assignment based on geographic proximity</li>
+                  <li>Resilient incident reports dashboard for organization dispatchers</li>
+                </ul>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/sarthar3/Resqon" target="_blank" rel="noopener" class="proj-link" id="proj-resqon-gh">GitHub →</a>
+              </div>
+            </div>
+
+          </div> <!-- projects-grid -->
+          <div class="projects-more-row">
+            <button type="button" class="btn-outline" id="toggleProjectsBtn">Show All 14 Projects (8 More) ↓</button>
+          </div>
+        </div> <!-- projects-main -->
+
+        <aside class="projects-sidebar animate-fade-left" style="animation-delay:.3s">
+          <h2 class="sidebar-title">Live Deployments</h2>
+          <div class="deployed-list">
+
+            <!-- IGP Sparklehood -->
+            <div class="deployed-item">
+              <a href="https://igp.sparklehood.com" target="_blank" rel="noopener" class="deployed-link">
+                igp.sparklehood.com ↗
+              </a>
+              <p class="deployed-desc">
+                Commercial EV infrastructure platform &amp; internal administrative CRM designed and built end-to-end for Sparklehood (Plankton Technology). Features real-time station management, lead flows, and operations CRM.
+              </p>
+              <div class="deployed-tags">
+                <span class="deployed-tag">Sparklehood</span>
+                <span class="deployed-tag">Admin CRM</span>
+                <span class="deployed-tag">Full-Stack</span>
+                <span class="deployed-tag">Production</span>
+              </div>
+            </div>
+
+            <!-- Shakthi Travels -->
+            <div class="deployed-item">
+              <a href="https://www.shakthitravels.in" target="_blank" rel="noopener" class="deployed-link">
+                www.shakthitravels.in ↗
+              </a>
+              <p class="deployed-desc">
+                Full-stack travel booking application. Front-end and Node.js backend hosted on Render, PostgreSQL database. Integrated with a background cronjob to periodically ping the server, avoiding Render's free-tier cold starts and ensuring zero downtime.
+              </p>
+              <div class="deployed-tags">
+                <span class="deployed-tag">Render</span>
+                <span class="deployed-tag">PostgreSQL</span>
+                <span class="deployed-tag">Cronjob</span>
+                <span class="deployed-tag">Hostinger</span>
+              </div>
+            </div>
+
+            <!-- Portopedia -->
+            <div class="deployed-item">
+              <a href="https://portopedia.netlify.app" target="_blank" rel="noopener" class="deployed-link">
+                portopedia.netlify.app ↗
+              </a>
+              <p class="deployed-desc">
+                Fast, serverless multi-profile display page. Built with pure HTML/CSS/JS and deployed directly onto Netlify with zero database dependencies.
+              </p>
+              <div class="deployed-tags">
+                <span class="deployed-tag">Netlify</span>
+                <span class="deployed-tag">No-DB</span>
+                <span class="deployed-tag">Frontend</span>
+              </div>
+            </div>
+
+            <!-- ShortLQ -->
+            <div class="deployed-item">
+              <a href="https://shortlq.netlify.app" target="_blank" rel="noopener" class="deployed-link">
+                shortlq.netlify.app ↗
+              </a>
+              <p class="deployed-desc">
+                URL Shortener &amp; Analytics platform built for the Katomaran Hackathon. Front-end deployed on Netlify, Node.js API hosted on Render, and database stored in MongoDB Atlas.
+              </p>
+              <div class="deployed-tags">
+                <span class="deployed-tag">Netlify</span>
+                <span class="deployed-tag">Render</span>
+                <span class="deployed-tag">MongoDB Atlas</span>
+              </div>
+            </div>
+
+          </div>
+        </aside>
+      </div> <!-- projects-layout -->
+    </section>
+
+    <!-- ==================== ACHIEVEMENTS & CERTIFICATIONS ==================== -->
+    <section id="achievements" class="scroll-section section-block">
+      <div class="section-header">
+        <div class="section-tag">Achievements</div>
+        <h2 class="section-title">Hackathons, Events &amp; Certifications</h2>
+        <p class="section-sub">Competitive hackathons, paper presentations, workshops, and verified credentials</p>
+      </div>
+
+      <!-- Hackathon Spotlight Banner -->
+      <div class="hackathon-banner animate-fade-up">
+        <div class="hackathon-left">
+          <div class="hackathon-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          </div>
+          <div class="hackathon-text">
+            <h3>Top 32 / 1000+ Teams</h3>
+            <p>Innomatics Research Labs 24-Hour AI Hackathon, Sep 2025</p>
+          </div>
+        </div>
+        <div class="hackathon-badges">
+          <span class="hbadge">Katomaran Hackathon (ShortLQ)</span>
+          <span class="hbadge">IBM Bob Dev Day x Watsonx.ai</span>
+          <span class="hbadge">AMD x LabLab.ai (RocDoc)</span>
+          <span class="hbadge">Innomatics AI</span>
+          <span class="hbadge">HackMatrix 2026</span>
+        </div>
+      </div>
+
+      <!-- Hackathons, Paper Presentations & Workshops -->
+      <div class="achievements-grid">
+        <!-- Hackathons -->
+        <div class="achievement-group">
+          <h3 class="achieve-group-title">
+            <span class="achieve-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span> Hackathons
+          </h3>
+          <div class="achieve-list">
+            <div class="achieve-card highlight-card-gold">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">Innomatics AI Hackathon</div>
+                  <div class="achieve-detail">Top 32 out of 1000+ teams · Sep 21–22, 2025</div>
+                </div>
+              </div>
+              <span class="achieve-badge gold">Top 32</span>
+            </div>
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">Katomaran Hackathon</div>
+                  <div class="achieve-detail">URL Shortener with Analytics (ShortLQ) · June 2026</div>
+                </div>
+              </div>
+              <span class="achieve-badge green">Demo</span>
+            </div>
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">IBM Bob Dev Day x Watsonx.ai</div>
+                  <div class="achieve-detail">48-Hour Hackathon · May 1–3, 2026</div>
+                </div>
+              </div>
+              <span class="achieve-badge blue">48h</span>
+            </div>
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">AMD x LabLab.ai</div>
+                  <div class="achieve-detail">72-Hour Hackathon · May 6–9, 2026</div>
+                </div>
+              </div>
+              <span class="achieve-badge purple">72h</span>
+            </div>
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">HackMatrix</div>
+                  <div class="achieve-detail">Nandha College of Engineering · Mar 17–18, 2026</div>
+                </div>
+              </div>
+              <span class="achieve-badge green">24h</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paper Presentations & Workshops -->
+        <div class="achievement-group">
+          <h3 class="achieve-group-title">
+            <span class="achieve-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span> Paper Presentations
+          </h3>
+          <div class="achieve-list">
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">DHRUVA 2024 — Screenless Display</div>
+                  <div class="achieve-detail">Karpagam College of Engineering · Mar 15, 2024</div>
+                </div>
+              </div>
+            </div>
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">NIT Trichy — Disease Prediction (ML + CNN)</div>
+                  <div class="achieve-detail">Animal and Plant Disease Prediction System</div>
+                </div>
+              </div>
+            </div>
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">PINNACLE 2K24 — Marine Life Saver</div>
+                  <div class="achieve-detail">Idea Presentation · CIT Coimbatore · Mar 22, 2024</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="achieve-group-title" style="margin-top: 1.5rem;">
+            <span class="achieve-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span> Workshops
+          </h3>
+          <div class="achieve-list">
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">Full Stack Dev with Cloud</div>
+                  <div class="achieve-detail">Livewire Coimbatore · Dec 17, 2023</div>
+                </div>
+              </div>
+            </div>
+            <div class="achieve-card">
+              <div class="achieve-left">
+                <div class="achieve-rank" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                <div class="achieve-info">
+                  <div class="achieve-name">Agentic AI Security &amp; Red Teaming</div>
+                  <div class="achieve-detail">NIT Trichy</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs-section" id="certifications" style="margin-top: 16px;">
         <div class="section-header">
-          <div class="section-tag">Featured Work</div>
-          <h2 class="section-title">Projects Spotlight</h2>
-          <p class="section-sub">A few highlights from my engineering journey</p>
+          <div class="section-tag">Credentials</div>
+          <h3 class="section-title">Certifications</h3>
         </div>
-        <div class="featured-projects">
-          <div class="feat-project-card" id="feat-daas">
-            <div class="feat-project-header">
-              <div class="feat-project-icon" style="background:linear-gradient(135deg,#8B5CF6,#6366F1);">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-              </div>
-              <div class="feat-project-meta">
-                <span class="feat-project-tag">LLM Distillation</span>
-                <span class="feat-project-tag">Cost Optimizer</span>
-              </div>
-            </div>
-            <h3>Ticket Summarization DaaS</h3>
-            <p>Production Distillation-as-a-Service (DaaS) system cutting LLM inference costs for IT enterprises using Teacher-Student models (GPT-4o/Claude supervising Qwen/Llama) with Generalized Knowledge Distillation (GKD).</p>
-            <div class="feat-tech-row">
-              <span>Python</span><span>FastAPI</span><span>PyTorch</span><span>GKD</span><span>LoRA</span>
-            </div>
-            <a href="projects.html#ticket-daas" class="feat-link" id="feat-daas-link">View Details →</a>
+        <div class="certs-grid">
+          <div class="cert-card verified-cert">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            <div class="cert-name">SAP Certified - Data Analyst - SAP Analytics Cloud</div>
+            <div class="cert-issuer">SAP (Credly Verified)</div>
+            <span class="cert-verified-pill">Verified</span>
           </div>
-
-          <div class="feat-project-card" id="feat-codesentinel">
-            <div class="feat-project-header">
-              <div class="feat-project-icon indigo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
-              <div class="feat-project-meta">
-                <span class="feat-project-tag">AI Platform</span>
-                <span class="feat-project-tag">Full-Stack</span>
-              </div>
-            </div>
-            <h3>CodeSentinel DP</h3>
-            <p>AI-Powered Developer Lifecycle Platform with 13 AI-driven features — code analysis, QA generation, CI/CD pipeline correction, and RAG-based chatbot with voice interaction.</p>
-            <div class="feat-tech-row">
-              <span>Python</span><span>FastAPI</span><span>React</span><span>RAG</span><span>ChromaDB</span>
-            </div>
-            <a href="projects.html#codesentinel" class="feat-link" id="feat-codesentinel-link">View Details →</a>
+          <div class="cert-card verified-cert">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+            <div class="cert-name">IT Academy: Cloud and Virtualization Concepts</div>
+            <div class="cert-issuer">VMware / Broadcom (Credly Verified)</div>
+            <span class="cert-verified-pill">Verified</span>
           </div>
-
-          <div class="feat-project-card" id="feat-nexusguard">
-            <div class="feat-project-header">
-              <div class="feat-project-icon" style="background:linear-gradient(135deg,#ef4444,#dc2626);">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-              </div>
-              <div class="feat-project-meta">
-                <span class="feat-project-tag">AI Security</span>
-                <span class="feat-project-tag">SDN</span>
-              </div>
-            </div>
-            <h3>NexusGuard-AI</h3>
-            <p>Autonomous AI-Driven Intrusion Detection and Mitigation System for Software-Defined Networks. ML-powered real-time threat detection and auto-response.</p>
-            <div class="feat-tech-row">
-              <span>Python</span><span>Mininet</span><span>Ryu SDN</span><span>ML/DL</span><span>Network Security</span>
-            </div>
-            <a href="projects.html#nexusguard" class="feat-link" id="feat-nexusguard-link">View Details →</a>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div>
+            <div class="cert-name">Reinforcement Fine-Tuning LLMs With GRPO</div>
+            <div class="cert-issuer">DeepLearning.AI</div>
           </div>
-
-          <div class="feat-project-card" id="feat-rocdoc">
-            <div class="feat-project-header">
-              <div class="feat-project-icon indigo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
-              </div>
-              <div class="feat-project-meta">
-                <span class="feat-project-tag">RAG AI</span>
-                <span class="feat-project-tag">AMD Hackathon</span>
-              </div>
-            </div>
-            <h3>RocDoc — AI Document Assistant</h3>
-            <p>Private AI document assistant for the AMD x LabLab.ai Hackathon. Upload PDFs, ask questions, get citation-grounded responses with live GPU telemetry.</p>
-            <div class="feat-tech-row">
-              <span>FastAPI</span><span>Next.js</span><span>ChromaDB</span><span>PyTorch</span><span>RAG</span>
-            </div>
-            <a href="projects.html#rocdoc" class="feat-link" id="feat-rocdoc-link">View Details →</a>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></div>
+            <div class="cert-name">Data Analytics Traineeship</div>
+            <div class="cert-issuer">Maiyyam</div>
           </div>
-        </div>
-        <div class="view-all-row">
-          <a href="projects.html" class="btn-outline" id="home-view-all-projects">View All Projects →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Hackathon Banner -->
-    <section class="hackathon-section">
-      <div class="section-inner">
-        <div class="hackathon-banner">
-          <div class="hackathon-left">
-            <div class="hackathon-icon">🏆</div>
-            <div class="hackathon-text">
-              <h3>Top 32 / 1000+ Teams</h3>
-              <p>Innomatics Research Labs 24-Hour AI Hackathon, Sep 2025</p>
-            </div>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg></div>
+            <div class="cert-name">Certified Lean Six Sigma AI Yellow Belt</div>
+            <div class="cert-issuer">S&amp;G</div>
           </div>
-          <div class="hackathon-badges">
-            <span class="hbadge">Katomaran Hackathon (ShortLQ)</span>
-            <span class="hbadge">IBM Bob Dev Day x Watsonx.ai</span>
-            <span class="hbadge">AMD x LabLab.ai (RocDoc)</span>
-            <span class="hbadge">Innomatics AI</span>
-            <span class="hbadge">HackMatrix 2026</span>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <div class="cert-name">Data Analytics with Python</div>
+            <div class="cert-issuer">MyCaptain</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/></svg></div>
+            <div class="cert-name">UI &amp; UX Designing with Figma</div>
+            <div class="cert-issuer">Maiyyam</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <div class="cert-name">Data Science Job Simulation</div>
+            <div class="cert-issuer">British Airways · Forage</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+            <div class="cert-name">Data Analytics Job Simulation</div>
+            <div class="cert-issuer">Tata Group · Forage</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+            <div class="cert-name">Scout Student — Rajyapuraskar</div>
+            <div class="cert-issuer">Camping Experience</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <div class="cert-name">State Level Spell Bee</div>
+            <div class="cert-issuer">English Literature</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- IEEE Conference Paper & Certificate Banner -->
-    <section class="ieee-home-section">
-      <div class="section-inner">
-        <div class="ieee-home-card">
-          <div class="ieee-home-left">
-            <div class="ieee-home-icon">📄</div>
-            <div class="ieee-home-text">
-              <div class="ieee-home-tags">
-                <span class="ieee-home-tag primary">IEEE Conference Paper</span>
-                <span class="ieee-home-tag">ICCWN 2026 · IEEE Maharashtra Section</span>
-                <span class="ieee-home-tag">Nov 23–24, 2026</span>
-              </div>
-              <h3>ZyraMesh: Trust-Calibrated Dual-Graph Agent Team Formation with Uncertainty-Gated Re-Orchestration</h3>
-              <p>Presented at 2026 International Conference on Computing, Communication and Wireless Networks (ICCWN), S.V.C.E.T · 91.8% Workflow Success · 4.1% ECE · 29.5% Cost Reduction</p>
+    <!-- ==================== YOUTUBE / TECH FEED ==================== -->
+    <section id="youtube" class="scroll-section section-block">
+      <div class="section-header">
+        <div class="section-tag">Videos &amp; Presentations</div>
+        <h2 class="section-title">Tech Feed</h2>
+        <p class="section-sub">Detailed project walkthroughs and technical tutorials</p>
+      </div>
+
+      <!-- Channel Spotlight -->
+      <div class="channel-spotlight-section">
+        <div class="channel-banner-card animate-fade-up">
+          <div class="channel-info-left">
+            <div class="channel-avatar-wrapper">
+              <img src="img/profile.jpg" alt="SARVESH THARUN" class="channel-avatar" />
+            </div>
+            <div class="channel-details">
+              <span class="channel-tag-pill">Official Channel</span>
+              <h2>SARVESH THARUN</h2>
+              <p>Deep-dives into cloud engineering, local DevOps testing, multi-cloud cost optimization automation, and
+                highly intelligent custom LLM agents.</p>
             </div>
           </div>
-          <div class="ieee-home-actions">
-            <a href="docs/ZyraMesh_IEEE_Paper.pdf" target="_blank" rel="noopener" class="ieee-home-btn primary" id="home-ieee-paper">IEEE Paper (PDF) →</a>
-            <a href="docs/ICCWN_2026_Certificate_Tharun_R.pdf" target="_blank" rel="noopener" class="ieee-home-btn secondary" id="home-ieee-cert">Certificate (PDF) →</a>
-            <a href="projects.html#ieee-publication" class="ieee-home-btn outline" id="home-ieee-details">Details →</a>
+          <div class="channel-action-right">
+            <a href="https://www.youtube.com/@sarveshtharun3" target="_blank" rel="noopener" class="yt-btn" id="yt-banner-visit-btn">
+              <svg viewBox="0 0 24 24" style="width:20px; height:20px; fill:currentColor;">
+                <path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837z" />
+                <path d="M9.545 8.568l6.3 3.432-6.3 3.432V8.568z" fill="var(--surface-card)" />
+              </svg>
+              <span>Subscribe on YouTube</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Videos Feed -->
+      <div class="videos-grid-section">
+        <div class="section-subtitle-row">
+          <h3 class="section-title" style="font-size: 1.65rem;">Video Walkthroughs</h3>
+          <p class="section-sub">Watch direct video reports of featured systems and projects</p>
+        </div>
+
+        <div class="videos-grid">
+          <!-- Video: ReIn Agent (LabLab.ai Hackathon) -->
+          <div class="video-card animate-fade-up" id="vid-rein">
+            <div class="video-iframe-wrapper">
+              <iframe src="https://www.youtube.com/embed/GPySpIiB2oI"
+                title="ReIn Agent: Research Console Walkthrough" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                onerror="this.style.display='none';this.nextElementSibling.style.display='block';"></iframe>
+              <a class="yt-thumb-fallback" href="https://www.youtube.com/watch?v=GPySpIiB2oI" target="_blank" rel="noopener"
+                style="display:none;position:relative;">
+                <img src="https://img.youtube.com/vi/GPySpIiB2oI/hqdefault.jpg"
+                  alt="ReIn Agent: Research Console Walkthrough thumbnail"
+                  style="width:100%;border-radius:1rem;">
+                <span class="yt-thumb-play"
+                  style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.6);border-radius:50%;padding:1rem;">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="#fff">
+                    <circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.4)" />
+                    <polygon points="20,16 34,24 20,32" fill="#fff" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="video-card-body">
+              <h3>ReIn Agent: Research Console — LabLab.ai Hackathon</h3>
+              <p>Walkthrough of ReIn Agent (Research Intelligence Agent), an AI assistant designed to convert voice/text prompts into comprehensive research reports. Built with Speechmatics speech recognition, Bright Data web intelligence, and LLM report synthesis.</p>
+              <div class="video-tags">
+                <span>Agentic AI</span><span>Speechmatics</span><span>LabLab.ai</span><span>Research Console</span><span>Bright Data</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video: ShortLQ (Katomaran Hackathon) -->
+          <div class="video-card animate-fade-up" style="animation-delay:.05s" id="vid-shortlq">
+            <div class="video-iframe-wrapper">
+              <iframe src="https://www.youtube.com/embed/88dAz-sRD54"
+                title="ShortLQ: URL Shortener with Analytics Walkthrough" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                onerror="this.style.display='none';this.nextElementSibling.style.display='block';"></iframe>
+              <a class="yt-thumb-fallback" href="https://www.youtube.com/watch?v=88dAz-sRD54" target="_blank" rel="noopener"
+                style="display:none;position:relative;">
+                <img src="https://img.youtube.com/vi/88dAz-sRD54/hqdefault.jpg"
+                  alt="ShortLQ: URL Shortener with Analytics Walkthrough thumbnail"
+                  style="width:100%;border-radius:1rem;">
+                <span class="yt-thumb-play"
+                  style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.6);border-radius:50%;padding:1rem;">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="#fff">
+                    <circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.4)" />
+                    <polygon points="20,16 34,24 20,32" fill="#fff" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="video-card-body">
+              <h3>ShortLQ: URL Shortener with Analytics — Katomaran Hackathon</h3>
+              <p>Walkthrough of ShortLQ, a full-stack URL shortener application built for the Katomaran Hackathon, showcasing user authentication, secure dashboards, custom aliases, expiration dates, QR code generation, and rich click analytics.</p>
+              <div class="video-tags">
+                <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Netlify</span><span>Render</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video 1: Cost Optimization -->
+          <div class="video-card animate-fade-up" style="animation-delay:.1s" id="vid-cost">
+            <div class="video-iframe-wrapper">
+              <iframe src="https://www.youtube.com/embed/c_HFrgOD9ms"
+                title="Multi-Cloud Cost Hygiene & Automation Walkthrough" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                onerror="this.style.display='none';this.nextElementSibling.style.display='block';"></iframe>
+              <a class="yt-thumb-fallback" href="https://youtu.be/c_HFrgOD9ms" target="_blank" rel="noopener"
+                style="display:none;position:relative;">
+                <img src="https://img.youtube.com/vi/c_HFrgOD9ms/hqdefault.jpg"
+                  alt="Multi-Cloud Cost Hygiene & Automation Walkthrough thumbnail"
+                  style="width:100%;border-radius:1rem;">
+                <span class="yt-thumb-play"
+                  style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.6);border-radius:50%;padding:1rem;">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="#fff">
+                    <circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.4)" />
+                    <polygon points="20,16 34,24 20,32" fill="#fff" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="video-card-body">
+              <h3>Multi-Cloud Cost Hygiene &amp; Automation</h3>
+              <p>Detailed architecture review and local simulation demonstration using Terraform, LocalStack, and a
+                custom Python Cost Janitor script to clean unused cloud assets.</p>
+              <div class="video-tags">
+                <span>DevOps</span><span>Terraform</span><span>LocalStack</span><span>Cloud Cost</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video 2: CodeSentinel -->
+          <div class="video-card animate-fade-up" style="animation-delay:.15s" id="vid-codesentinel">
+            <div class="video-iframe-wrapper">
+              <iframe src="https://www.youtube.com/embed/PSLfzQ_TDLI" title="CodeSentinel Developer Platform" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                onerror="this.style.display='none';this.nextElementSibling.style.display='block';"></iframe>
+              <a class="yt-thumb-fallback" href="https://youtu.be/PSLfzQ_TDLI" target="_blank" rel="noopener"
+                style="display:none;position:relative;">
+                <img src="https://img.youtube.com/vi/PSLfzQ_TDLI/hqdefault.jpg"
+                  alt="CodeSentinel Developer Platform thumbnail" style="width:100%;border-radius:1rem;">
+                <span class="yt-thumb-play"
+                  style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.6);border-radius:50%;padding:1rem;">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="#fff">
+                    <circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.4)" />
+                    <polygon points="20,16 34,24 20,32" fill="#fff" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="video-card-body">
+              <h3>CodeSentinel Developer Platform — IBM Hackathon</h3>
+              <p>Official deep-dive demonstrating 13 automated agentic AI tools for CI/CD self-healing pipelines,
+                incident analysis, and smart RAG logging built with Watsonx.ai.</p>
+              <div class="video-tags">
+                <span>Agentic AI</span><span>FastAPI</span><span>RAG</span><span>Watsonx.ai</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video 3: AI Mart -->
+          <div class="video-card animate-fade-up" style="animation-delay:.2s" id="vid-aimart">
+            <div class="video-iframe-wrapper">
+              <iframe src="https://www.youtube.com/embed/Pxez3s0bDs0" title="AI mart Showcase" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                onerror="this.style.display='none';this.nextElementSibling.style.display='block';"></iframe>
+              <a class="yt-thumb-fallback" href="https://youtu.be/Pxez3s0bDs0" target="_blank" rel="noopener"
+                style="display:none;position:relative;">
+                <img src="https://img.youtube.com/vi/Pxez3s0bDs0/hqdefault.jpg" alt="AI mart Showcase thumbnail"
+                  style="width:100%;border-radius:1rem;">
+                <span class="yt-thumb-play"
+                  style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.6);border-radius:50%;padding:1rem;">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="#fff">
+                    <circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.4)" />
+                    <polygon points="20,16 34,24 20,32" fill="#fff" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="video-card-body">
+              <h3>AI mart — The Bangalore Innovation Challenge</h3>
+              <p>Walkthrough of AI mart, an innovative and interactive AI-driven e-commerce concept developed for The
+                Bangalore Innovation Challenge by Softway.</p>
+              <div class="video-tags">
+                <span>Generative AI</span><span>E-commerce</span><span>Innovation</span><span>Softway</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video 4: Resume Screen -->
+          <div class="video-card animate-fade-up" style="animation-delay:.25s" id="vid-resumecheck">
+            <div class="video-iframe-wrapper">
+              <iframe src="https://www.youtube.com/embed/ALGQ4uDHM08" title="Automated Resume Relevance Check System" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                onerror="this.style.display='none';this.nextElementSibling.style.display='block';"></iframe>
+              <a class="yt-thumb-fallback" href="https://youtu.be/ALGQ4uDHM08" target="_blank" rel="noopener"
+                style="display:none;position:relative;">
+                <img src="https://img.youtube.com/vi/ALGQ4uDHM08/hqdefault.jpg"
+                  alt="Automated Resume Relevance Check System thumbnail" style="width:100%;border-radius:1rem;">
+                <span class="yt-thumb-play"
+                  style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.6);border-radius:50%;padding:1rem;">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="#fff">
+                    <circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.4)" />
+                    <polygon points="20,16 34,24 20,32" fill="#fff" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="video-card-body">
+              <h3>Automated Resume Relevance Check System</h3>
+              <p>Demo showcasing the Automated Resume Relevance Check System built to screen resumes against job
+                descriptions, analyzing key alignment using AI models.</p>
+              <div class="video-tags">
+                <span>NLP</span><span>AI Screening</span><span>Python</span><span>Innomatics</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="scroll-section section-block">
+      <div class="section-header">
+        <div class="section-tag">Let's Connect</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Open to internships, collaborations, and full-time roles</p>
+      </div>
+
+      <div class="contact-section">
+        <div class="contact-grid">
+          <!-- Left: Info -->
+          <div class="contact-info animate-fade-right">
+            <h2>Let's build something great together</h2>
+            <p>I'm a final year AI &amp; Data Science student actively seeking internship and full-time opportunities. If you're working on interesting problems in AI, cloud, or full-stack engineering — I'd love to hear from you.</p>
+
+            <div class="contact-links">
+              <a href="mailto:sarveshtharun3388@gmail.com" class="contact-link-card" id="contact-email">
+                <div class="contact-link-icon" style="background:linear-gradient(135deg,#5E7A5B,#2F3A2F)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="contact-link-text">
+                  <span class="contact-link-label">Email</span>
+                  <span class="contact-link-value">sarveshtharun3388@gmail.com</span>
+                </div>
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+
+              <a href="tel:+917845986796" class="contact-link-card" id="contact-phone">
+                <div class="contact-link-icon" style="background:linear-gradient(135deg,#7A9476,#5E7A5B)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.25 2 2 0 0 1 3.57 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="contact-link-text">
+                  <span class="contact-link-label">Phone</span>
+                  <span class="contact-link-value">+91 7845986796</span>
+                </div>
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+
+              <a href="https://linkedin.com/in/sarvesh-tharun" target="_blank" rel="noopener" class="contact-link-card" id="contact-linkedin">
+                <div class="contact-link-icon" style="background:linear-gradient(135deg,#4A6347,#2F3A2F)">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </div>
+                <div class="contact-link-text">
+                  <span class="contact-link-label">LinkedIn</span>
+                  <span class="contact-link-value">linkedin.com/in/sarvesh-tharun</span>
+                </div>
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+
+              <a href="https://github.com/sarthar3" target="_blank" rel="noopener" class="contact-link-card" id="contact-github">
+                <div class="contact-link-icon" style="background:linear-gradient(135deg,#24292e,#586069)">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </div>
+                <div class="contact-link-text">
+                  <span class="contact-link-label">GitHub</span>
+                  <span class="contact-link-value">github.com/sarthar3</span>
+                </div>
+                <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+
+              <div class="contact-link-card location-card">
+                <div class="contact-link-icon" style="background:linear-gradient(135deg,#9C836B,#6F7D63)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="contact-link-text">
+                  <span class="contact-link-label">Location</span>
+                  <span class="contact-link-value">Coimbatore, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="Resume.pdf" target="_blank" rel="noopener" class="btn-primary" id="contact-resume-btn" style="margin-top:1rem;display:inline-flex;gap:.6rem;align-items:center;width:fit-content;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.1rem;height:1.1rem"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="contact-form-wrap animate-fade-left">
+            <div class="contact-form-card">
+              <h3>Send a Message</h3>
+              <p class="form-note">This opens your email client with a pre-filled message</p>
+              <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" placeholder="Sharmal" required />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email-input">Your Email</label>
+                  <input type="email" id="contact-email-input" placeholder="abc@example.com" required />
+                </div>
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <input type="text" id="contact-subject" placeholder="..." />
+                </div>
+                <div class="form-group">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" rows="3" placeholder="Hi Tharun, I'd love to connect about..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width" id="contact-send-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.1rem;height:1.1rem"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                  Send via Email
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Tharun R &nbsp;·&nbsp; AI &amp; Data Science · Cloud &amp; DevOps · Full-Stack</p>
+      <a href="#home" class="footer-top-link">Back to Top ↑</a>
+    </footer>
 
   </main>
 
-  <script src="js/main.js?v=2.0.1"></script>
-  <script src="js/home.js?v=2.0.1"></script>
-  <script src="js/effects.js"></script>
+  <script src="js/main.js?v=6.0.0"></script>
+  <script src="js/home.js?v=6.0.0"></script>
+  <script src="js/effects.js?v=6.0.0"></script>
 </body>
 </html>
